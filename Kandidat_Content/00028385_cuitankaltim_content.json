@@ -1,0 +1,47 @@
+{
+    "path": "00028385_cuitankaltim",
+    "selector": {
+        "date": {
+            "tag": ".jeg_meta_date a",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            ".jeg_post_tags a"
+        ],
+        "title": "h1.jeg_post_title",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".entry-header .jeg_meta_author a"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".jeg_featured.featured_image img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".content-inner p"
+        ],
+        "categories": [
+            ".jeg_meta_category a"
+        ],
+        "exceptions": [
+            ".jnews_related_post_container",
+            "script",
+            "style"
+        ],
+        "article_link": {
+            "patterns": [],
+            "selectors": [
+                ""
+            ]
+        }
+    }
+}

@@ -1,0 +1,49 @@
+{
+    "path": "00028381_radarpekalongan_disway",
+    "selector": {
+        "date": {
+            "tag": "[itemprop=\"datePublished\"]",
+            "attr": "content",
+            "format": "yyyy-mm-dd"
+        },
+        "tags": [
+            "div.tags a",
+            "meta[name='keywords']"
+        ],
+        "title": "div.post h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                "div.post-info #author strong"
+            ]
+        },
+        "images": [
+            {
+                "tag": "div.post > div.bottom-15 img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            "div.post > p"
+        ],
+        "categories": [
+            "ul.breadcrumb li:nth-child(2) a"
+        ],
+        "exceptions": [
+            "style",
+            "script"
+        ],
+        "article_link": {
+            "patterns": [
+                "BACA JUGA:"
+            ],
+            "selectors": [
+                "strong"
+            ]
+        }
+    }
+}

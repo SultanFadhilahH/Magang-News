@@ -1,0 +1,52 @@
+{
+    "path": "00028426_news_bitcoin",
+    "selector": {
+        "date": {
+            "tag": "[property=\"article:published_time\"]",
+            "attr": "content",
+            "format": "yyyy-mm-dd"
+        },
+        "tags": [
+            ""
+        ],
+        "title": "h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".order-6 a[href*='/author/']"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".article__body img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".article__body > p",
+            ".article__body > div > p"
+        ],
+        "categories": [
+            ""
+        ],
+        "exceptions": [
+            ".article__body iframe",
+            ".article__body figure",
+            ".article__body script",
+            ".article__body style",
+            ".order-12",
+            "[aria-label='Advertisement']",
+            ".bg-success-100",
+            "style",
+            "script"
+        ],
+        "article_link": {
+            "patterns": [],
+            "selectors": []
+        }
+    }
+}

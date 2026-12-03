@@ -1,0 +1,46 @@
+{
+    "path": "00028394_analisasiber",
+    "selector": {
+        "date": {
+            "tag": ".gmr-metacontent time.entry-date",
+            "attr": "",
+            "format": "dd/mm/yyyy"
+        },
+        "tags": [
+            ".tags-links a"
+        ],
+        "title": "h1.entry-title",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".gmr-metacontent-single .entry-author.vcard a"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".gmr-featured-wrap img",
+                "attr": "data-src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".entry-content > p"
+        ],
+        "categories": [
+            ".gmr-metacontent-single .cat-links a"
+        ],
+        "exceptions": [
+            ".newkarma-core-related-post.site-main.gmr-single.gmr-list-related",
+            ".newkarma-core-related-post.site-main.gmr-single.gmr-gallery-related",
+            "style",
+            "script"
+        ],
+        "article_link": {
+            "patterns": [],
+            "selectors": []
+        }
+    }
+}

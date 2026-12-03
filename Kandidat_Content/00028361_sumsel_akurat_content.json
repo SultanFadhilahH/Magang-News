@@ -1,0 +1,50 @@
+{
+    "path": "00028361_sumsel_akurat",
+    "selector": {
+        "date": {
+            "tag": ".mb-6.text-sm",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            "a[href*='/tag/'] span"
+        ],
+        "title": "h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": " |"
+            },
+            "selectors": [
+                ".mb-6.text-sm"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".space-y-6 img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".prose p"
+        ],
+        "categories": [
+            "div.flex.gap-1 a.text-brand1"
+        ],
+        "exceptions": [
+            ".mt-8 pt-6",
+            ".insert_ads",
+            "script",
+            "style"
+        ],
+        "article_link": {
+            "patterns": [
+                "Baca Juga: "
+            ],
+            "selectors": [
+                "em"
+            ]
+        }
+    }
+}

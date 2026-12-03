@@ -1,0 +1,53 @@
+{
+    "path": "00028423_tribratanewspoldakaltim",
+    "selector": {
+        "date": {
+            "tag": ".the-post-header time.post-date",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            ""
+        ],
+        "title": ".the-post-header h1.post-title",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".meta-item.post-author.has-img a"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".featured img",
+                "attr": "srcset"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".post-content.entry-content > p"
+        ],
+        "categories": [
+            ""
+        ],
+        "exceptions": [
+            ".post-share",
+            ".post-share-float",
+            ".post-share-bot",
+            ".single-featured",
+            ".comments",
+            "style",
+            "script"
+        ],
+        "article_link": {
+            "patterns": [
+                "BACA JUGA"
+            ],
+            "selectors": [
+                ".post-content.entry-content > div > a"
+            ]
+        }
+    }
+}

@@ -1,0 +1,47 @@
+{
+    "path": "00028375_nadaviral",
+    "selector": {
+        "date": {
+            "tag": "p.tanggal-single",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [],
+        "title": "h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                "p.nama-penulis a"
+            ]
+        },
+        "images": [
+            {
+                "tag": "p.foto-utama > img",
+                "attr": "data-src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            "div#single-article-text"
+        ],
+        "categories": [
+            "p.single-kategori a[rel='category tag']"
+        ],
+        "exceptions": [
+            ".desktop-berita-terbaru",
+            "script",
+            "style"
+        ],
+        "article_link": {
+            "patterns": [
+                "Baca Juga :"
+            ],
+            "selectors": [
+                ".ctaText"
+            ]
+        }
+    }
+}

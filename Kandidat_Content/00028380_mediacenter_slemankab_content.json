@@ -1,0 +1,53 @@
+{
+    "path": "00028380_mediacenter_slemankab",
+    "selector": {
+        "date": {
+            "tag": ".entry-date.published",
+            "attr": "datetime",
+            "format": "yyyy-mm-dd"
+        },
+        "tags": [],
+        "title": "h1.entry-title",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".entry-meta .author_name"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".post-thumbnail img, .entry-content img",
+                "attr": "src"
+            }
+        ],
+        "videos": [
+            {
+                "tag": ".entry-content iframe",
+                "attr": "src"
+            }
+        ],
+        "contents": [
+            ".entry-content p"
+        ],
+        "categories": [
+            "ul.post-categories li a"
+        ],
+        "exceptions": [
+            ".single-related-posts-section",
+            "script",
+            "style"
+        ],
+        "article_link": {
+            "patterns": [
+                ""
+            ],
+            "selectors": [
+                ""
+            ]
+        }
+    },
+    "tunnel_mode": "venom"
+}

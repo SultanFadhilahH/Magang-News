@@ -1,0 +1,49 @@
+{
+    "path": "00028391_cwibc",
+    "selector": {
+        "date": {
+            "tag": ".oduu-published-on time",
+            "attr": "",
+            "format": "MMMM dd, yyyy"
+        },
+        "tags": [
+            ".oduu-tags-link span"
+        ],
+        "title": "h1.oduu-article-title",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".oduu-article-author-name"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".oduu-featured-images img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".oduu-content > p"
+        ],
+        "categories": [
+            ".oduu-breadcrumbs li:nth-of-type(3) span[itemprop='name']"
+        ],
+        "exceptions": [
+            "aside.oduu-posts-related",
+            "style",
+            "script"
+        ],
+        "article_link": {
+            "patterns": [
+                "Also Read"
+            ],
+            "selectors": [
+                ".oduu-widget.oduu-posts-related"
+            ]
+        }
+    }
+}

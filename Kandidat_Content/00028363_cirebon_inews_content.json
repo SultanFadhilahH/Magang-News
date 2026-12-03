@@ -1,0 +1,49 @@
+{
+    "path": "00028363_cirebon_inews",
+    "selector": {
+        "date": {
+            "tag": ".createdAt",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            ".tagList a"
+        ],
+        "title": "h1.headerTitle",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".authorList div"
+            ]
+        },
+        "images": [
+            {
+                "tag": "figure.headerImg img, .bodyArticleWrapper img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".bodyArticleWrapper p"
+        ],
+        "categories": [
+            ".breadcrumb a:nth-child(2)"
+        ],
+        "exceptions": [
+            ".widgetListArticle.col",
+            "script",
+            "style"
+        ],
+        "article_link": {
+            "patterns": [
+                "Baca Juga"
+            ],
+            "selectors": [
+                ".bacaJuga"
+            ]
+        }
+    }
+}

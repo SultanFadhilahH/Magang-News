@@ -1,0 +1,52 @@
+{
+    "path": "00028371_news_lavx",
+    "selector": {
+        "date": {
+            "tag": ".article-hero-panel__date",
+            "attr": "",
+            "format": "MMMM dd, yyyy"
+        },
+        "tags": [
+            "a.article-tags__tag"
+        ],
+        "title": "h1.article-hero-panel__title",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                "a.article-hero-panel__author"
+            ]
+        },
+        "images": [
+            {
+                "tag": "",
+                "attr": ""
+            }
+        ],
+        "videos": [],
+        "contents": [
+            "p.article-summary",
+            "div.markdown-content p",
+            "div.markdown-content h2",
+            "div.markdown-content h3"
+        ],
+        "categories": [
+            "span.article-hero-panel__tag"
+        ],
+        "exceptions": [
+            "script",
+            "style",
+            ".article-suggestions"
+        ],
+        "article_link": {
+            "patterns": [
+                ""
+            ],
+            "selectors": [
+                ""
+            ]
+        }
+    }
+}

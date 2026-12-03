@@ -1,0 +1,49 @@
+{
+    "path": "00028367_statusjabar",
+    "selector": {
+        "date": {
+            "tag": "time.entry-date",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            "ul.td-tags a"
+        ],
+        "title": "h1.entry-title",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                "div.td-post-author-name a"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".td-post-featured-image img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            "div.td-post-content p.wp-block-paragraph"
+        ],
+        "categories": [
+            "ul.td-category a"
+        ],
+        "exceptions": [
+            "script",
+            "style"
+        ],
+        "article_link": {
+            "patterns": [
+                ""
+            ],
+            "selectors": [
+                ""
+            ]
+        }
+    },
+    "tunnel_mode": "venom"
+}

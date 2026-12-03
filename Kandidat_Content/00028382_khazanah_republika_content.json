@@ -1,0 +1,49 @@
+{
+    "path": "00028382_khazanah_republika",
+    "selector": {
+        "date": {
+            "tag": ".date-item__headline",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            ".tag ul li a"
+        ],
+        "title": "h1",
+        "author": {
+            "pattern": {
+                "open": "Rep:",
+                "close": "/"
+            },
+            "selectors": [
+                ".max-card__title div"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".komik.islam-digest-khazanah.max-card__image > figure > img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            "article p"
+        ],
+        "categories": [
+            ""
+        ],
+        "exceptions": [
+            ".container-lit.container-lit-terkait",
+            "script",
+            "style"
+        ],
+        "article_link": {
+            "patterns": [
+                "Baca Juga"
+            ],
+            "selectors": [
+                ".picked-article"
+            ]
+        }
+    }
+}

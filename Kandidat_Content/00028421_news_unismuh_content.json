@@ -1,0 +1,57 @@
+{
+    "path": "00028421_news_unismuh",
+    "selector": {
+        "date": {
+            "tag": ".entry-meta li:nth-child(2)",
+            "attr": "",
+            "format": "MMMM dd, yyyy"
+        },
+        "tags": [
+            ".meta-tags a"
+        ],
+        "title": ".entry-header .entry-title",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".entry-meta .item-author a"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".entry-thumbnail-area img, .entry-content img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".entry-content p"
+        ],
+        "categories": [
+            ".entry-categories a"
+        ],
+        "exceptions": [
+            ".xs_social_share_widget",
+            ".post-share",
+            ".share-box-area",
+            ".entry-footer",
+            ".meta-tags",
+            ".post-navigation",
+            ".entry-content iframe",
+            ".entry-content script",
+            ".entry-content style",
+            "style",
+            "script"
+        ],
+        "article_link": {
+            "patterns": [
+                ""
+            ],
+            "selectors": [
+                ""
+            ]
+        }
+    }
+}

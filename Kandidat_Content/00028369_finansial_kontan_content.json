@@ -1,0 +1,47 @@
+{
+    "path": "00028369_finansial_kontan",
+    "selector": {
+        "date": {
+            "tag": ".fs14.ff-opensans.font-gray",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            ".tagl.fleft.fs14"
+        ],
+        "title": "h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": "Adi Wikanto"
+            },
+            "selectors": [
+                ".source-or-editor b"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".img-detail-desk img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".tmpt-desk-kon p"
+        ],
+        "categories": [],
+        "exceptions": [
+            "script",
+            "style",
+            ".list-berita"
+        ],
+        "article_link": {
+            "patterns": [
+                "Baca Juga: "
+            ],
+            "selectors": [
+                "strong"
+            ]
+        }
+    }
+}

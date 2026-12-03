@@ -1,0 +1,53 @@
+{
+    "path": "00028389_lenteramaluku",
+    "selector": {
+        "date": {
+            "tag": ".entry-date.published",
+            "attr": "",
+            "format": "MMMM dd, yyyy"
+        },
+        "tags": [
+            "footer.entry-footer-single .tags-links a"
+        ],
+        "title": "h1.entry-title",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".entry-header-single .author.vcard a"
+            ]
+        },
+        "images": [
+            {
+                "tag": "figure.gmr-thumbnail-single img",
+                "attr": "src"
+            },
+            {
+                "tag": ".entry-content.entry-content-single img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".entry-content.entry-content-single > p"
+        ],
+        "categories": [
+            ".entry-header-single .cat-links-content a"
+        ],
+        "exceptions": [
+            ".post-views",
+            "footer.entry-footer",
+            ".gmr-related-post",
+            "script",
+            "style"
+        ],
+        "article_link": {
+            "patterns": [],
+            "selectors": [
+                ""
+            ]
+        }
+    }
+}

@@ -1,0 +1,55 @@
+{
+    "path": "00028377_okinews_disway",
+    "selector": {
+        "date": {
+            "tag": "[itemprop=\"datePublished\"]",
+            "attr": "content",
+            "format": "yyyy-mm-dd"
+        },
+        "tags": [
+            ".tags a"
+        ],
+        "title": "h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".author strong"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".post.text-black-1 img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".post.text-black-1 p"
+        ],
+        "categories": [
+            ".category",
+            ".breadcrumb li"
+        ],
+        "exceptions": [
+            ".related-article",
+            ".ads-wrapper",
+            "script",
+            "style"
+        ],
+        "article_link": {
+            "patterns": [
+                ".*"
+            ],
+            "selectors": [
+                "header a",
+                ".article-title a"
+            ]
+        }
+    },
+    "full_page": {
+        "page": "all"
+    }
+}

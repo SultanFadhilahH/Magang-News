@@ -1,0 +1,52 @@
+{
+    "path": "00028392_wartademokrasi",
+    "selector": {
+        "date": {
+            "tag": ".post-meta .c-bottom span:first-child",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            ".tag a.btn-tag"
+        ],
+        "title": "h1.post-title",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".post-meta .c-author span"
+            ]
+        },
+        "images": [
+            {
+                "tag": "figure.post-image img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".desc .markdown p",
+            ".desc .markdown h2",
+            ".desc .markdown h3",
+            ".desc .markdown li"
+        ],
+        "categories": [
+            ""
+        ],
+        "exceptions": [
+            ".related-post",
+            "style",
+            "script"
+        ],
+        "article_link": {
+            "patterns": [
+                "Baca Juga: "
+            ],
+            "selectors": [
+                ".c-also-read.with-image"
+            ]
+        }
+    }
+}

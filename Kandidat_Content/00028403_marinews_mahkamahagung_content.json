@@ -1,0 +1,43 @@
+{
+    "path": "00028403_marinews_mahkamahagung",
+    "selector": {
+        "date": {
+            "tag": ".blog-details .entry-meta span:first-child",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [],
+        "title": ".blog-details h1.detailh1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".blog-details .entry-meta span:nth-child(2) a"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".blog-details .gw1__img img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".blog-details article p"
+        ],
+        "categories": [],
+        "exceptions": [
+            ".blog-details article p:has(a[href*=\"whatsapp.com/channel\"])",
+            "script",
+            "iframe",
+            "style"
+        ],
+        "article_link": {
+            "patterns": [],
+            "selectors": []
+        }
+    },
+    "tunnel_mode": "venom"
+}

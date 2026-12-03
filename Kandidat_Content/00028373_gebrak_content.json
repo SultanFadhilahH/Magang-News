@@ -1,0 +1,48 @@
+{
+    "path": "00028373_gebrak",
+    "selector": {
+        "date": {
+            "tag": ".item-metadata.posts-date",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [],
+        "title": "h1.entry-title",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ""
+            ]
+        },
+        "images": [
+            {
+                "tag": "div.post-thumbnail img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            "div.entry-content"
+        ],
+        "categories": [
+            ""
+        ],
+        "exceptions": [
+            ".promotionspace.enable-promotionspace",
+            ".af-main-banner-latest-posts.grid-layout",
+            "script",
+            "ins"
+        ],
+        "article_link": {
+            "patterns": [
+                "Baca Juga"
+            ],
+            "selectors": [
+                ".gebrak-baca-juga"
+            ]
+        }
+    }
+}

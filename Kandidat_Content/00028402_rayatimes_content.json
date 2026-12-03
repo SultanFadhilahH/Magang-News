@@ -1,0 +1,51 @@
+{
+    "path": "00028402_rayatimes",
+    "selector": {
+        "date": {
+            "tag": "header p.wc-meta time",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            "p:has(span.text-ash) a"
+        ],
+        "title": "header h1.wc-display",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                "header p.wc-meta span a"
+            ]
+        },
+        "images": [
+            {
+                "tag": "header figure .wc-photo img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".wc-prose p",
+            ".wc-prose h2"
+        ],
+        "categories": [
+            "header a.wc-kanal"
+        ],
+        "exceptions": [
+            ".wc-prose aside",
+            "script",
+            "iframe",
+            "style"
+        ],
+        "article_link": {
+            "patterns": [
+                "Baca juga"
+            ],
+            "selectors": [
+                "aside"
+            ]
+        }
+    }
+}

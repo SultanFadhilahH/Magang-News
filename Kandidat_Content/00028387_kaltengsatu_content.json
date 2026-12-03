@@ -1,0 +1,40 @@
+{
+    "path": "00028387_kaltengsatu",
+    "selector": {
+        "date": {
+            "tag": "span.f1-s-3 span:nth-of-type(2)",
+            "attr": "",
+            "format": "dd-mm-yyyy"
+        },
+        "tags": [],
+        "title": "h3.f1-l-3",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                "span.f1-s-3 a"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".wrap-pic-max-w.p-b-30 > img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            "div[align='justify'] p"
+        ],
+        "categories": [],
+        "exceptions": [
+            "script",
+            "style"
+        ],
+        "article_link": {
+            "patterns": [],
+            "selectors": []
+        }
+    }
+}

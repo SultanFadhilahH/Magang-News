@@ -1,0 +1,51 @@
+{
+    "path": "00028388_mediasuaramabes",
+    "selector": {
+        "date": {
+            "tag": "[property=\"article:published_time\"]",
+            "attr": "content",
+            "format": "yyyy-mm-dd"
+        },
+        "tags": [
+            ".tags a"
+        ],
+        "title": "#printArea > h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".info._info h4 a"
+            ]
+        },
+        "images": [
+            {
+                "tag": "._featured img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".wrap-post._artikel p"
+        ],
+        "categories": [
+            "#printArea > ._category a"
+        ],
+        "exceptions": [
+            ".related-content",
+            ".banner-parallax",
+            ".banner",
+            "script",
+            "style"
+        ],
+        "article_link": {
+            "patterns": [
+                "Baca juga: "
+            ],
+            "selectors": [
+                ".related-content"
+            ]
+        }
+    }
+}

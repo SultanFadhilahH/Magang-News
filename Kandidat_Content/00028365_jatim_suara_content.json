@@ -1,0 +1,50 @@
+{
+    "path": "00028365_jatim_suara",
+    "selector": {
+        "date": {
+            "tag": "div.date-article span",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            "ul.list-tag a"
+        ],
+        "title": "div.info h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": " | "
+            },
+            "selectors": [
+                "div.writer span"
+            ]
+        },
+        "images": [
+            {
+                "tag": "figure.img-cover img, article.detail-content img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            "article.detail-content p"
+        ],
+        "categories": [
+            "div.top-detail a"
+        ],
+        "exceptions": [
+            ".headline-middle-content-y",
+            "#recWidgetRecommendation",
+            "script",
+            "style"
+        ],
+        "article_link": {
+            "patterns": [
+                "Baca Juga:"
+            ],
+            "selectors": [
+                ".baca-juga-new"
+            ]
+        }
+    }
+}

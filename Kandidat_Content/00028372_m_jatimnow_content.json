@@ -1,0 +1,48 @@
+{
+    "path": "00028372_m_jatimnow",
+    "selector": {
+        "date": {
+            "tag": ".entry-date.published.updated",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            "footer.entry-footer-single span.tags-links a"
+        ],
+        "title": "h1.entry-title",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                "span.cat-links-content a"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".content-single img",
+                "attr": "data-src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            "div.entry-content-single p",
+            "div.entry-content-single h2"
+        ],
+        "categories": [],
+        "exceptions": [
+            "script",
+            "style",
+            "#mgw1677001_01a02"
+        ],
+        "article_link": {
+            "patterns": [
+                "Baca juga: "
+            ],
+            "selectors": [
+                ".bacajuga"
+            ]
+        }
+    }
+}

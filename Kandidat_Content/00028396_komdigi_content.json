@@ -1,0 +1,39 @@
+{
+    "path": "00028396_komdigi",
+    "selector": {
+        "date": {
+            "tag": "header section div > span:last-child",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            "section a[href*='/berita/tags']"
+        ],
+        "title": "header h3.font-bold",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": []
+        },
+        "images": [
+            {
+                "tag": "header figure img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            "#section_text_body .custom-body > p"
+        ],
+        "categories": [
+            "header section div > span:first-child"
+        ],
+        "exceptions": [],
+        "article_link": {
+            "patterns": [],
+            "selectors": []
+        }
+    }
+}

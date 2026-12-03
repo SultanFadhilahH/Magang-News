@@ -1,0 +1,52 @@
+{
+    "path": "00028393_jateng_harianjogja",
+    "selector": {
+        "date": {
+            "tag": ".author-details .publish-date",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            ".article-tags a.tag"
+        ],
+        "title": "h1.article-detail-title",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".author-details .author-name a"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".article-detail-image img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".article-detail-content > p",
+            ".article-detail-content > h3"
+        ],
+        "categories": [
+            ".breadcrumb .current"
+        ],
+        "exceptions": [
+            ".cek-berita",
+            ".related-articles-simple",
+            ".section-ketiga",
+            "style",
+            "script"
+        ],
+        "article_link": {
+            "patterns": [
+                "BACA JUGA"
+            ],
+            "selectors": [
+                ".baca-juga-section"
+            ]
+        }
+    }
+}

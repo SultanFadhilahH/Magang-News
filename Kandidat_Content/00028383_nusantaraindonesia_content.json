@@ -1,0 +1,49 @@
+{
+    "path": "00028383_nusantaraindonesia",
+    "selector": {
+        "date": {
+            "tag": ".post-author-premium .auth-date",
+            "attr": "",
+            "format": "MMMM dd, yyyy"
+        },
+        "tags": [
+            ""
+        ],
+        "title": "h1.post_entry_title",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".post-author-premium .name-top"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".post_middle .separator img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".post_middle div"
+        ],
+        "categories": [
+            ""
+        ],
+        "exceptions": [
+            ".related_posts_feed",
+            "script",
+            "style"
+        ],
+        "article_link": {
+            "patterns": [
+                "Baca juga"
+            ],
+            "selectors": [
+                ".also_read"
+            ]
+        }
+    }
+}

@@ -1,0 +1,51 @@
+{
+    "path": "00028405_banten_idntimes",
+    "selector": {
+        "date": {
+            "tag": "[data-testid=\"publish-date-article\"] time",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            "p.article-text a[href*=\"/tag/\"]"
+        ],
+        "title": "h1[data-testid=\"title-article\"]",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                "[data-testid=\"author-article-1\"]"
+            ]
+        },
+        "images": [
+            {
+                "tag": "#article-image figure img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            "#article-description p.article-text",
+            "#article-listicle h2",
+            "#article-listicle p.article-text"
+        ],
+        "categories": [
+            ""
+        ],
+        "exceptions": [
+            ".wrapper-ads",
+            "#article-read-experience",
+            "figure",
+            "figcaption",
+            "script",
+            "style",
+            "iframe"
+        ],
+        "article_link": {
+            "patterns": [],
+            "selectors": []
+        }
+    }
+}

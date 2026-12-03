@@ -1,0 +1,53 @@
+{
+    "path": "00028401_kabarmelayu",
+    "selector": {
+        "date": {
+            "tag": ".card--detail .nama-reporter",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            ".card--detail .div-tag span.tag a"
+        ],
+        "title": ".card--detail .card-title h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".card--detail .nama-reporter a"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".card--detail figure.card-image img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".card--detail .card-isi .leftbig"
+        ],
+        "categories": [],
+        "exceptions": [
+            ".card--detail .card-isi .leftbig blockquote",
+            ".card--detail .card-isi .leftbig .bagi-1",
+            ".card--detail .card-isi .leftbig .labelhead_1",
+            ".card--detail .card-isi .leftbig .div-tag",
+            ".card--detail .card-isi .leftbig #liste_terkait",
+            ".card--detail .card-isi .leftbig .fb-comments",
+            "script",
+            "iframe",
+            "style"
+        ],
+        "article_link": {
+            "patterns": [
+                "Baca Juga:"
+            ],
+            "selectors": [
+                "blockquote"
+            ]
+        }
+    }
+}

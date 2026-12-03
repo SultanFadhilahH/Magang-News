@@ -1,0 +1,51 @@
+{
+    "path": "00028386_leisure_harianjogja",
+    "selector": {
+        "date": {
+            "tag": ".publish-date",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            ".article-tags a.tag"
+        ],
+        "title": "h1.article-detail-title",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".author-name a"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".article-detail-image img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".article-detail-content p"
+        ],
+        "categories": [
+            ".breadcrumb .current"
+        ],
+        "exceptions": [
+            ".section-ketiga",
+            ".related-articles-simple",
+            ".latest-news-section.full-width",
+            "script",
+            "style"
+        ],
+        "article_link": {
+            "patterns": [
+                "BACA JUGA"
+            ],
+            "selectors": [
+                ".baca-juga-section"
+            ]
+        }
+    }
+}

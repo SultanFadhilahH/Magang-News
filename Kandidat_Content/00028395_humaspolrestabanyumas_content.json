@@ -1,0 +1,39 @@
+{
+    "path": "00028395_humaspolrestabanyumas",
+    "selector": {
+        "date": {
+            "tag": ".bg-white.border > .mb-3 > span.text-body:nth-of-type(1)",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [],
+        "title": ".bg-white.border > h1.text-secondary",
+        "author": {
+            "pattern": {
+                "open": "oleh",
+                "close": ""
+            },
+            "selectors": [
+                ".bg-white.border > .mb-3 > span.text-body:nth-of-type(2)"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".position-relative.mb-3 > img.img-fluid",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".bg-white.border > p"
+        ],
+        "categories": [
+            ".bg-white.border > .mb-3 > a.badge-primary"
+        ],
+        "exceptions": [],
+        "article_link": {
+            "patterns": [],
+            "selectors": []
+        }
+    }
+}

@@ -1,0 +1,48 @@
+{
+    "path": "00028384_jogja_times",
+    "selector": {
+        "date": {
+            "tag": "article div.border-b div.font-medium",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            "article div.mt-6.pt-6 a.badge"
+        ],
+        "title": "article h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                "article div.mt-8.pt-6 span.font-semibold"
+            ]
+        },
+        "images": [
+            {
+                "tag": "div.pt-20 > div.relative img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            "div.prose p"
+        ],
+        "categories": [],
+        "exceptions": [
+            "div.not-prose",
+            "div.bg-gray-50",
+            "script",
+            "style"
+        ],
+        "article_link": {
+            "patterns": [
+                "Baca juga"
+            ],
+            "selectors": [
+                ".my-6"
+            ]
+        }
+    }
+}

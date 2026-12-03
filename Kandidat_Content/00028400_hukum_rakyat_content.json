@@ -1,0 +1,48 @@
+{
+    "path": "00028400_hukum_rakyat",
+    "selector": {
+        "date": {
+            "tag": ".post-header .post-time",
+            "attr": "",
+            "format": "dd/mm/yyyy"
+        },
+        "tags": [
+            ".widget.tags li a span"
+        ],
+        "title": ".post-header h1.post-title",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".post-header .post-author a"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".post-featured img.featured-image",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".post-article .post-content p",
+            ".post-article .post-content ol"
+        ],
+        "categories": [
+            ".breadcrumbs ul li:last-child a"
+        ],
+        "exceptions": [
+            ".google-auto-placed",
+            "ins",
+            "script",
+            "iframe",
+            "style"
+        ],
+        "article_link": {
+            "patterns": [],
+            "selectors": []
+        }
+    }
+}

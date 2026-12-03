@@ -1,0 +1,57 @@
+{
+    "path": "00028378_jambi_wahananews",
+    "selector": {
+        "date": {
+            "tag": ".fw-normal.title.text-center.text-muted.mb-4",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            ".news-tagar a.tag-item"
+        ],
+        "title": "h1.title",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": " - Utama"
+            },
+            "selectors": [
+                "h2.title"
+            ]
+        },
+        "images": [
+            {
+                "tag": "figure.news-image img",
+                "attr": "src"
+            }
+        ],
+        "videos": [
+            {
+                "tag": "section.wn-video-container iframe",
+                "attr": "src"
+            }
+        ],
+        "contents": [
+            ".news-post p"
+        ],
+        "categories": [
+            ""
+        ],
+        "exceptions": [
+            ".seksi-terkait.mb-4",
+            "script",
+            "style"
+        ],
+        "article_link": {
+            "patterns": [
+                "Baca Juga:"
+            ],
+            "selectors": [
+                ".d-block.news-post-terkait"
+            ]
+        }
+    },
+    "full_page": {
+        "page": "all"
+    }
+}
