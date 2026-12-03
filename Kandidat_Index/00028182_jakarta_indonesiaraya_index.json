@@ -1,26 +1,27 @@
 {
-    "url": "https://tribratanewspoldakaltim.com/",
-    "path": "00028423_tribratanewspoldakaltim",
+    "url": "https://jakarta.indonesiaraya.co.id/",
+    "path": "00028182_jakarta_indonesiaraya",
     "selector": {
         "url": {
-            "tag": ".post-meta .post-title a",
+            "tag": "h2 > a",
             "prefix": ""
         },
         "meta": {
             "img": {
-                "tag": ".media > a.image-link > span.wp-post-image",
-                "prefix": "data-bgsrc"
+                "tag": ".latest__img > a > img",
+                "prefix": ""
             },
             "time": {
-                "tag": ".post-meta-items time.post-date"
+                "tag": ".latest__date"
             },
             "category": {
-                "tag": ".cat-labels a.category"
+                "tag": ""
             }
         },
         "title": {
-            "tag": ".post-meta .post-title a"
+            "tag": "h2 > a"
         },
-        "container": ".block-content .loop article.l-post.small-post"
-    }
+        "container": ".latest__wrap .latest__right"
+    },
+    "tunnel_mode": "venom"
 }
