@@ -1,0 +1,26 @@
+{
+    "url": "https://terbitan.com/",
+    "path": "00028349_terbitan",
+    "selector": {
+        "url": {
+            "tag": "h3 > a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".vb-post > a > img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".tb-meta-inews > span"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": "h3 > a"
+        },
+        "container": ".wp-block-group.has-global-padding.is-layout-constrained.wp-block-group-is-layout-constrained"
+    }
+}

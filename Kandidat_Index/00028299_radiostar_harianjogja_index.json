@@ -1,0 +1,26 @@
+{
+    "url": "https://radiostar.harianjogja.com/",
+    "path": "00028299_radiostar_harianjogja",
+    "selector": {
+        "url": {
+            "tag": "h3 > a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".post__thumb > a > img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": "time"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": "h3 > a"
+        },
+        "container": ".posts-list.list-space-md.list-seperated .list-item"
+    }
+}

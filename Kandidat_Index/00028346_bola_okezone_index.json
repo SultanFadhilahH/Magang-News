@@ -1,0 +1,26 @@
+{
+    "url": "https://bola.okezone.com/",
+    "path": "00028346_bola_okezone",
+    "selector": {
+        "url": {
+            "tag": "h2 > a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".article-image > img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".time-text"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": "h2 > a"
+        },
+        "container": ".jscroll-inner .group-brt-terkini"
+    }
+}

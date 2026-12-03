@@ -1,0 +1,26 @@
+{
+    "url": "https://health.tribunnews.com/",
+    "path": "00028339_health_tribunnews",
+    "selector": {
+        "url": {
+            "tag": "h3 > a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".card > img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".time"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": "h3 > a"
+        },
+        "container": ".tnx-viewport .card"
+    }
+}

@@ -1,0 +1,26 @@
+{
+    "url": "https://regional.espos.id/",
+    "path": "00028314_regional_espos",
+    "selector": {
+        "url": {
+            "tag": "h2 > a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".post-img > a > img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".esp_meta"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": "h2 > a"
+        },
+        "container": ".wrap.post-wrap.mb-3 .esp_post.post-md.style-latest.grid-meta"
+    }
+}

@@ -1,0 +1,26 @@
+{
+    "url": "https://bisnis.cilacap.info/",
+    "path": "00028424_bisnis_cilacap",
+    "selector": {
+        "url": {
+            "tag": "h2 a, h3 a, a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".box-item img, img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".meta-time, time, span"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": "h2 a, h3 a, h2, h3"
+        },
+        "container": ".infinite-container article, .infinite-container [id^='post-'], article"
+    }
+}

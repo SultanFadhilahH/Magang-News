@@ -1,0 +1,26 @@
+{
+    "url": "https://lombok.inews.id/",
+    "path": "00028422_lombok_inews",
+    "selector": {
+        "url": {
+            "tag": "h4 > a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".cardImg > img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".postTime"
+            },
+            "category": {
+                "tag": ".kanal"
+            }
+        },
+        "title": {
+            "tag": "h4 > a"
+        },
+        "container": ".widgetListArticle__body.pb-0 .cardArticle"
+    }
+}

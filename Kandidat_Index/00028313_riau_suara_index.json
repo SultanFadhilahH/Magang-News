@@ -1,0 +1,26 @@
+{
+    "url": "https://riau.suara.com/",
+    "path": "00028313_riau_suara",
+    "selector": {
+        "url": {
+            "tag": ".text-list-item-y > a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".img-thumb-4 > a > img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".date-list-item-y"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": ".text-list-item-y > a"
+        },
+        "container": ".list-item-y-img-retangle .item"
+    }
+}

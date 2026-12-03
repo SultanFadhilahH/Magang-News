@@ -1,0 +1,26 @@
+{
+    "url": "https://www.sulawesipos.com/",
+    "path": "00028277_sulawesipos",
+    "selector": {
+        "url": {
+            "tag": "h3 > a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".td-module-thumb > a > span",
+                "prefix": ""
+            },
+            "time": {
+                "tag": "time"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": "h3 > a"
+        },
+        "container": ".wpb_wrapper .td_block_inner.td-mc1-wrap"
+    }
+}

@@ -1,0 +1,26 @@
+{
+    "url": "https://health.kompas.com/",
+    "path": "00028420_health_kompas",
+    "selector": {
+        "url": {
+            "tag": "h3 > a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".trenLatest__img > a > img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".tren__date"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": "h3 > a"
+        },
+        "container": ".trenLatest .trenLatest__item.clearfix"
+    }
+}

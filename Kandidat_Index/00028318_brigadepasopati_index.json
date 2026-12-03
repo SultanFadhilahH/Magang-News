@@ -1,0 +1,26 @@
+{
+    "url": "https://brigadepasopati.com/",
+    "path": "00028318_brigadepasopati",
+    "selector": {
+        "url": {
+            "tag": "h2 > a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".post-image > a > img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".c-time_ago"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": "h2 > a"
+        },
+        "container": ".c-post-left .post-content"
+    }
+}

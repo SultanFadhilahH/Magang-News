@@ -1,0 +1,27 @@
+{
+    "url": "https://jabar.jpnn.com/",
+    "path": "00028312_jabar_jpnn",
+    "selector": {
+        "url": {
+            "tag": "h3 > a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".content-picture > a > img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".silver"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": "h3 > a"
+        },
+        "container": ".content-list"
+    },
+    "tunnel_mode": "venom"
+}

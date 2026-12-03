@@ -1,0 +1,26 @@
+{
+    "url": "https://sumbar.sigapnews.co.id/",
+    "path": "00028284_sumbar_sigapnews",
+    "selector": {
+        "url": {
+            "tag": "h3 > a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".pic > a > img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".date"
+            },
+            "category": {
+                "tag": ".iconskategori"
+            }
+        },
+        "title": {
+            "tag": "h3 > a"
+        },
+        "container": ".block_popular_posts .article"
+    }
+}

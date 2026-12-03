@@ -1,0 +1,26 @@
+{
+    "url": "https://balihbalihan.com/",
+    "path": "00028306_balihbalihan",
+    "selector": {
+        "url": {
+            "tag": "h3 > a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".post-thumb.ts-resize > a > img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".post-date"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": "h3 > a"
+        },
+        "container": ".grid-loadmore-content.row .post-block-style"
+    }
+}

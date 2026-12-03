@@ -1,0 +1,26 @@
+{
+    "url": "https://soccer.viva.co.id/",
+    "path": "00028360_soccer_viva",
+    "selector": {
+        "url": {
+            "tag": ".article-list-title",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".article-list-thumb > a > img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".article-list-date.content_center > span"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": "h2"
+        },
+        "container": ".article-list-container .article-list-row"
+    }
+}

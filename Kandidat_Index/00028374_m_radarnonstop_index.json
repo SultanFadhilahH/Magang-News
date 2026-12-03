@@ -1,0 +1,26 @@
+{
+    "url": "https://m.radarnonstop.co/",
+    "path": "00028374_m_radarnonstop",
+    "selector": {
+        "url": {
+            "tag": ".left.ListCol1 > a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".right.ListCol2 > a > img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": "h6"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": ".left.ListCol1 > a"
+        },
+        "container": "#content_news .box-shadow-new"
+    }
+}

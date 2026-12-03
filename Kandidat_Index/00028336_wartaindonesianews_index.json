@@ -1,0 +1,26 @@
+{
+    "url": "https://www.wartaindonesianews.co.id/",
+    "path": "00028336_wartaindonesianews",
+    "selector": {
+        "url": {
+            "tag": "h2 > a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".rec-image > a > img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".post-date.published"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": "h2 > a"
+        },
+        "container": ".blog-posts.hfeed.container .blog-post.hentry.mediapost>"
+    }
+}

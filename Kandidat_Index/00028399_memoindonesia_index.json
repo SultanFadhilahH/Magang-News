@@ -1,0 +1,26 @@
+{
+    "url": "https://memoindonesia.co.id/",
+    "path": "00028399_memoindonesia",
+    "selector": {
+        "url": {
+            "tag": "h3 > a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".p-featured > a > img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": "time"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": "h3 > a"
+        },
+        "container": ".elementor-widget-container .p-wrap.p-list.p-list-1"
+    }
+}

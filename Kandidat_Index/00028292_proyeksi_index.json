@@ -1,0 +1,26 @@
+{
+    "url": "https://proyeksi.id/",
+    "path": "00028292_proyeksi",
+    "selector": {
+        "url": {
+            "tag": ".news-feed-list > a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".news-feed-list > a > figure > img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".tanggal"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": ".news-feed-text-block > h2"
+        },
+        "container": "#news-feed .news-feed-list"
+    }
+}

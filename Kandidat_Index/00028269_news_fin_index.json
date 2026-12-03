@@ -1,0 +1,27 @@
+{
+    "url": "https://news.fin.co.id/",
+    "path": "00028269_news_fin",
+    "selector": {
+        "url": {
+            "tag": "h3 > a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".fin-card.fin-card-row > a > img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".fin-card-meta"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": "h3 > a"
+        },
+        "container": ".fin-stack .fin-card.fin-card-row"
+    },
+    "tunnel_mode": "venom"
+}

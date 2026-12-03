@@ -1,0 +1,26 @@
+{
+    "url": "https://m.tribunnews.com/",
+    "path": "00028275_m_tribunnews",
+    "selector": {
+        "url": {
+            "tag": ".berloc-box-title > p > a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".berloc-box-image > a > img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": "time"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": ".berloc-box-title"
+        },
+        "container": ".berloc-box-list-container .berloc-box-list"
+    }
+}

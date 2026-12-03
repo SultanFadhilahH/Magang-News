@@ -1,0 +1,26 @@
+{
+    "url": "https://spotlight.indozone.id/",
+    "path": "00028427_spotlight_indozone",
+    "selector": {
+        "url": {
+            "tag": "h2 > a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".pic > a > img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".meta-info"
+            },
+            "category": {
+                "tag": ".kanal.spotlight"
+            }
+        },
+        "title": {
+            "tag": "h2 > a"
+        },
+        "container": ".news-list-1.first-bigger.mt-4 .news-item"
+    }
+}

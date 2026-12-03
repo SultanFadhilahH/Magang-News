@@ -1,0 +1,26 @@
+{
+    "url": "https://radarmadura.jawapos.com/",
+    "path": "00028370_radarmadura_jawapos",
+    "selector": {
+        "url": {
+            "tag": "h3 > a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".ui-link.ui-link--underline-auto > img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".ui-text.ui-r-fz.ui-r-lh.ui-r-ls.line-clamp-1"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": "h3 > a"
+        },
+        "container": ".ui-section.ui-r-py .ui-r-mb.group"
+    }
+}

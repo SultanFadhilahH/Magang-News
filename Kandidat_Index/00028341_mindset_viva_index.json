@@ -1,0 +1,26 @@
+{
+    "url": "https://mindset.viva.co.id/",
+    "path": "00028341_mindset_viva",
+    "selector": {
+        "url": {
+            "tag": ".article-list-title",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".article-list-thumb.thumb-loading > a > img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".article-list-date.content_center"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": ".article-list-title > h2"
+        },
+        "container": ".article-list-container .article-list-row"
+    }
+}

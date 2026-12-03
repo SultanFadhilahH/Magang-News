@@ -1,0 +1,26 @@
+{
+    "url": "https://jabar.infotren.id/",
+    "path": "00028332_jabar_infotren",
+    "selector": {
+        "url": {
+            "tag": "h6 > a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".col-auto > a > img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".text-muted"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": "h6 > a"
+        },
+        "container": ".d-none.d-md-block .sorotan-side-item"
+    }
+}

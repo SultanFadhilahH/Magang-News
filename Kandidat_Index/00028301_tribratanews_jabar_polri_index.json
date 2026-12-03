@@ -1,0 +1,27 @@
+{
+    "url": "https://tribratanews.jabar.polri.go.id/",
+    "path": "00028301_tribratanews_jabar_polri",
+    "selector": {
+        "url": {
+            "tag": "h3 > a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".terbaru-thumb > a > img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".terbaru-meta"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": "h3 > a"
+        },
+        "container": ".terbaru-list .terbaru-item"
+    },
+    "tunnel_mode": "venom"
+}

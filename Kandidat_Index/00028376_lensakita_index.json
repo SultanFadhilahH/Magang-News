@@ -1,0 +1,26 @@
+{
+    "url": "https://lensakita.id/",
+    "path": "00028376_lensakita",
+    "selector": {
+        "url": {
+            "tag": "h3 > a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".jeg_postsmall.jeg_load_more_flag > img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".jeg_meta_date"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": "h3 > a"
+        },
+        "container": ".jeg_posts .jeg_postsmall.jeg_load_more_flag .jeg_postblock_content"
+    }
+}

@@ -1,0 +1,27 @@
+{
+    "url": "https://tribratanews-resmetro.lampung.polri.go.id/",
+    "path": "00028324_tribratanews_resmetro_lampung_polri",
+    "selector": {
+        "url": {
+            "tag": ".text-decoration-none.text-body",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".ratio.ratio-4x3.rounded-3.overflow-hidden.shadow-sm > img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".text-muted"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": "h3"
+        },
+        "container": ".col-lg-4"
+    },
+    "tunnel_mode": "venom"
+}

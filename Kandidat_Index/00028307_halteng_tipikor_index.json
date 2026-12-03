@@ -1,0 +1,26 @@
+{
+    "url": "https://halteng.tipikor.id/",
+    "path": "00028307_halteng_tipikor",
+    "selector": {
+        "url": {
+            "tag": "h2 a, h3 a, a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": "img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".tanggal, time, span"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": "h2 a, h3 a, h2"
+        },
+        "container": ".news-feed-list, article"
+    }
+}

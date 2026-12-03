@@ -1,0 +1,26 @@
+{
+    "url": "https://news.nusamandiri.ac.id/",
+    "path": "00028309_news_nusamandiri",
+    "selector": {
+        "url": {
+            "tag": "h2 > a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".post > a > img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": "time"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": "h2 > a"
+        },
+        "container": ".nze-latposts .post"
+    }
+}

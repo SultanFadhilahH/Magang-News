@@ -1,0 +1,26 @@
+{
+    "url": "https://publiksatu.co.id/",
+    "path": "00028289_publiksatu",
+    "selector": {
+        "url": {
+            "tag": "h3 > a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".mini > a > img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".tgl"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": "h3 > a"
+        },
+        "container": ".blok .mini"
+    }
+}

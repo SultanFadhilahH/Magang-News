@@ -1,0 +1,26 @@
+{
+    "url": "https://pemmzchannel.com/",
+    "path": "00028390_pemmzchannel",
+    "selector": {
+        "url": {
+            "tag": "h3 > a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".jeg_thumb > a",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".jeg_meta_date"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": "h3 > a"
+        },
+        "container": ".jeg_posts.row .jeg_post.jeg_pl_sm.format-standard"
+    }
+}

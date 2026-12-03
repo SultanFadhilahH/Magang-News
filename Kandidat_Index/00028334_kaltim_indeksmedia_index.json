@@ -1,0 +1,26 @@
+{
+    "url": "https://kaltim.indeksmedia.id/",
+    "path": "00028334_kaltim_indeksmedia",
+    "selector": {
+        "url": {
+            "tag": "h2 > a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".media-image > img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".list-time"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": "h2 > a"
+        },
+        "container": ".widget-content .article-item "
+    }
+}

@@ -1,0 +1,26 @@
+{
+    "url": "https://www.news.elharamainwisata.com/",
+    "path": "00028297_news_elharamainwisata",
+    "selector": {
+        "url": {
+            "tag": "h2 > a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".wp-block-post-featured-image > a > img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".gb-text.gb-text-2a514249"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": "h2 > a"
+        },
+        "container": ".gb-element-030513dc .gb-looper-f4fad4c2"
+    }
+}

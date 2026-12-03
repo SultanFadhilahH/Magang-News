@@ -1,0 +1,26 @@
+{
+    "url": "https://okebajo.com/",
+    "path": "00028366_okebajo",
+    "selector": {
+        "url": {
+            "tag": "h3 > a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".has-watermark-wrapper > img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".terkini-time"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": "h3 > a"
+        },
+        "container": ".terkini-posts-list .terkini-post-row"
+    }
+}

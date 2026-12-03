@@ -1,0 +1,26 @@
+{
+    "url": "https://tren.murianews.com/",
+    "path": "00028315_tren_murianews",
+    "selector": {
+        "url": {
+            "tag": ".text-card > a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".img-card > img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".cl-gray.margin-left-sm"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": ".text-card > a"
+        },
+        "container": ".blockbox.margin-bottom-xl .card-box.ft150.margin-bottom-xl"
+    }
+}

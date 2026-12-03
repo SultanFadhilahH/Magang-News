@@ -1,0 +1,26 @@
+{
+    "url": "https://serpong.inews.id/",
+    "path": "00028425_serpong_inews",
+    "selector": {
+        "url": {
+            "tag": "h4 > a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".cardImg > img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".postTime"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": "h4 > a"
+        },
+        "container": ".widgetListArticle__body.pb-0 .cardArticle"
+    }
+}

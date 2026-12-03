@@ -1,0 +1,26 @@
+{
+    "url": "https://sports.okezone.com/",
+    "path": "00028368_sports_okezone",
+    "selector": {
+        "url": {
+            "tag": "h2 > a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".subgroup > a > img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".time-text"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": "h2 > a"
+        },
+        "container": ".jscroll-inner .group-brt-terkini"
+    }
+}

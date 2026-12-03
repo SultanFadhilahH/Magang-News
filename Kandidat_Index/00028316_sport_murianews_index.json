@@ -1,0 +1,26 @@
+{
+    "url": "https://sport.murianews.com/",
+    "path": "00028316_sport_murianews",
+    "selector": {
+        "url": {
+            "tag": ".text-card > a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".img-card > img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".cl-gray.margin-left-sm"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": "h3"
+        },
+        "container": ".blockbox.margin-bottom-xl .card-box.ft150.margin-bottom-xl"
+    }
+}
