@@ -1,0 +1,41 @@
+{
+    "path": "00028328_lpplrspdttu_tvbiinmaffo_ttukab",
+    "selector": {
+        "date": {
+            "tag": ".entry-date.published.updated",
+            "attr": "",
+            "format": "MMMM dd, yyyy"
+        },
+        "tags": [],
+        "title": "h1.entry-title",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".author.vcard"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".post-thumbnail img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".entry-content p"
+        ],
+        "categories": [],
+        "exceptions": [
+            "style",
+            "script",
+            ".related-posts"
+        ],
+        "article_link": {
+            "patterns": [],
+            "selectors": []
+        }
+    }
+}

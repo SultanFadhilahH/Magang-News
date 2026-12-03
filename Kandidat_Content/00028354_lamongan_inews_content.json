@@ -1,0 +1,53 @@
+{
+    "path": "00028354_lamongan_inews",
+    "selector": {
+        "date": {
+            "tag": ".createdAt",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            "a[href*='/tag/']"
+        ],
+        "title": "h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".author",
+                "meta[name='author']"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".headerArticle.mt24 > figure > img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            "article p",
+            ".side-read p",
+            "#content-body p"
+        ],
+        "categories": [
+            ".breadcrumb a:nth-child(2)"
+        ],
+        "exceptions": [
+            ".widgetListArticle.col",
+            ".adsPlacement.mgid",
+            "script",
+            "style"
+        ],
+        "article_link": {
+            "patterns": [
+                ""
+            ],
+            "selectors": [
+                ""
+            ]
+        }
+    }
+}

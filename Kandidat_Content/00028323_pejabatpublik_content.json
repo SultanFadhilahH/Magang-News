@@ -1,0 +1,45 @@
+{
+    "path": "00028323_pejabatpublik",
+    "selector": {
+        "date": {
+            "tag": "time.entry-date, time",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [],
+        "title": "h1.entry-title, h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ".com"
+            },
+            "selectors": [
+                ".post-published.updated"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".single-featured img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".entry-content p"
+        ],
+        "categories": [],
+        "exceptions": [
+            "style",
+            "script",
+            "blockquote"
+        ],
+        "article_link": {
+            "patterns": [
+                "Baca Juga:"
+            ],
+            "selectors": [
+                ".ctaText"
+            ]
+        }
+    }
+}

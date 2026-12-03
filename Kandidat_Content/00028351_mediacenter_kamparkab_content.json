@@ -1,0 +1,45 @@
+{
+    "path": "00028351_mediacenter_kamparkab",
+    "selector": {
+        "date": {
+            "tag": ".text-dark.text-capitalize.ml-1",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [],
+        "title": ".wrapper__post__title h2, h2.title, h1",
+        "author": {
+            "pattern": {
+                "open": "by",
+                "close": ""
+            },
+            "selectors": [
+                ".card__post__author-info a",
+                ".card__post__author-info li:first-child"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".wrap__article-detail img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".card__post__body p",
+            ".wrapper__post__title p",
+            ".row p"
+        ],
+        "categories": [
+            ".card__post__category a"
+        ],
+        "exceptions": [
+            "script",
+            "style"
+        ],
+        "article_link": {
+            "patterns": [],
+            "selectors": []
+        }
+    }
+}

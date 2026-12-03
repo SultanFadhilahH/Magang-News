@@ -1,0 +1,43 @@
+{
+    "path": "00028305_kepri_batampos",
+    "selector": {
+        "date": {
+            "tag": ".entry-date.updated.td-module-date",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            ""
+        ],
+        "title": ".tdb-block-inner.td-fix-index > h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".tdb-author-name"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".wp-caption.aligncenter img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".tdb-block-inner.td-fix-index p"
+        ],
+        "categories": [
+            ""
+        ],
+        "exceptions": [
+            ".tdb-next-post.tdb-next-post-bg.tdb-post-prev"
+        ],
+        "article_link": {
+            "patterns": [],
+            "selectors": []
+        }
+    }
+}

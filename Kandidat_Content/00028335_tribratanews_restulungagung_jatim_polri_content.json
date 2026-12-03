@@ -1,0 +1,42 @@
+{
+    "path": "00028335_tribratanews_restulungagung_jatim_polri",
+    "selector": {
+        "date": {
+            "tag": "[property=\"article:published_time\"]",
+            "attr": "content",
+            "format": "yyyy-mm-dd"
+        },
+        "tags": [],
+        "title": "h1.post-title, h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".post-author-meta.sp-left"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".post-image img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".post-content p",
+            ".entry-content p"
+        ],
+        "categories": [],
+        "exceptions": [
+            "style",
+            "script",
+            ".section.section-related-posts"
+        ],
+        "article_link": {
+            "patterns": [],
+            "selectors": []
+        }
+    }
+}

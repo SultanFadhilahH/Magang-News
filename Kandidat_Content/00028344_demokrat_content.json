@@ -1,0 +1,42 @@
+{
+    "path": "00028344_demokrat",
+    "selector": {
+        "date": {
+            "tag": ".updated.rich-snippet-hidden",
+            "attr": "",
+            "format": "yy-mm-dd"
+        },
+        "tags": [],
+        "title": "h1.entry-title",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".vcard .fn a"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".fusion-image-wrapper img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".post-content"
+        ],
+        "categories": [
+            ".fusion-single-line-meta a[rel='category tag']"
+        ],
+        "exceptions": [
+            "style",
+            "script"
+        ],
+        "article_link": {
+            "patterns": [],
+            "selectors": []
+        }
+    }
+}

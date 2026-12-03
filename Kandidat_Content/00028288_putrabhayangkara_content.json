@@ -1,0 +1,45 @@
+{
+    "path": "00028288_putrabhayangkara",
+    "selector": {
+        "date": {
+            "tag": ".item-metadata.posts-date",
+            "attr": "",
+            "format": "MMMM dd, yyyy"
+        },
+        "tags": [
+            ""
+        ],
+        "title": ".content-area h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                "header.entry-header .item-metadata.posts-author a"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".post-thumbnail.full-width-image img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".entry-content p"
+        ],
+        "categories": [
+            "header.entry-header .covernews-categories.category-color-1"
+        ],
+        "exceptions": [
+            ".em-reated-posts.col-ten",
+            "style",
+            "script"
+        ],
+        "article_link": {
+            "patterns": [],
+            "selectors": []
+        }
+    }
+}

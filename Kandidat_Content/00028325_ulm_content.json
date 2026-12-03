@@ -1,0 +1,42 @@
+{
+    "path": "00028325_ulm",
+    "selector": {
+        "date": {
+            "tag": ".entry-date, time",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [],
+        "title": "h1.entry-title, h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".vcard.author.author_name"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".post-formats-wrapper img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".entry-content p"
+        ],
+        "categories": [],
+        "exceptions": [
+            "style",
+            "script",
+            ".related-archive"
+        ],
+        "article_link": {
+            "patterns": [],
+            "selectors": []
+        }
+    },
+    "tunnel_mode": "venom"
+}

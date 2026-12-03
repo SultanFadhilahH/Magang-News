@@ -1,0 +1,45 @@
+{
+    "path": "00028357_english_kontan",
+    "selector": {
+        "date": {
+            "tag": ".fs13.color-gray.mar-t-10",
+            "attr": "",
+            "format": "MMMM dd, yyyy"
+        },
+        "tags": [],
+        "title": "h1",
+        "author": {
+            "pattern": {
+                "open": "Reporter: ",
+                "close": "Editor"
+            },
+            "selectors": [
+                "#penulis"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".sec_kiri img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".ctn p"
+        ],
+        "categories": [],
+        "exceptions": [
+            ".list_nws",
+            "script",
+            "style"
+        ],
+        "article_link": {
+            "patterns": [
+                "Read Also: "
+            ],
+            "selectors": [
+                ".bacajuga-inside"
+            ]
+        }
+    }
+}

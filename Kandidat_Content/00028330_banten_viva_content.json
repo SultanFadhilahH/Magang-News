@@ -1,0 +1,47 @@
+{
+    "path": "00028330_banten_viva",
+    "selector": {
+        "date": {
+            "tag": ".main-content-date",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [],
+        "title": ".main-content-top h1",
+        "author": {
+            "pattern": {
+                "open": "Oleh :",
+                "close": ""
+            },
+            "selectors": [
+                ".main-content-author"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".main-content-image img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".main-content-detail p"
+        ],
+        "categories": [],
+        "exceptions": [
+            "style",
+            "script",
+            "blockquote"
+        ],
+        "article_link": {
+            "patterns": [
+                "Baca Juga:",
+                "BACA JUGA:"
+            ],
+            "selectors": [
+                "strong",
+                "a"
+            ]
+        }
+    }
+}

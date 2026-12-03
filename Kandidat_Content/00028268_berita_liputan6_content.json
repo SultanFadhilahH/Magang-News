@@ -1,0 +1,49 @@
+{
+    "path": "00028268_berita_liputan6",
+    "selector": {
+        "date": {
+            "tag": ".read-page-box__author__trigger",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            ""
+        ],
+        "title": ".read-page--header > h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".read-page-box__author__name"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".read-page--photo-gallery--item__link > img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".read-page--content p"
+        ],
+        "categories": [
+            ""
+        ],
+        "exceptions": [
+            ".advertisement-placeholder",
+            "style",
+            "script"
+        ],
+        "article_link": {
+            "patterns": [
+                "BACA JUGA:"
+            ],
+            "selectors": [
+                ".baca-juga-collections"
+            ]
+        }
+    }
+}

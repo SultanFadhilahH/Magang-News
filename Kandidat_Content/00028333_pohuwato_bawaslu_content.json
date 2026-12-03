@@ -1,0 +1,41 @@
+{
+    "path": "00028333_pohuwato_bawaslu",
+    "selector": {
+        "date": {
+            "tag": ".news-author-date time",
+            "attr": "",
+            "format": "MMMM dd, yyyy"
+        },
+        "tags": [],
+        "title": "h1, .page-title",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".author-name"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".node__content img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".field--name-body p, article p"
+        ],
+        "categories": [],
+        "exceptions": [
+            "style",
+            "script",
+            ".view-content"
+        ],
+        "article_link": {
+            "patterns": [],
+            "selectors": []
+        }
+    }
+}

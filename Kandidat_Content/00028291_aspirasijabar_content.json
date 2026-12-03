@@ -1,0 +1,49 @@
+{
+    "path": "00028291_aspirasijabar",
+    "selector": {
+        "date": {
+            "tag": ".date-header-item",
+            "attr": "",
+            "format": "MMMM dd, yyyy"
+        },
+        "tags": [
+            ""
+        ],
+        "title": ".post-outer h1",
+        "author": {
+            "pattern": {
+                "open": "Redaksi : ",
+                "close": ""
+            },
+            "selectors": [
+                ".fn"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".separator img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".post-body.entry-content"
+        ],
+        "categories": [
+            ""
+        ],
+        "exceptions": [
+            "#related-posts",
+            "style",
+            "script"
+        ],
+        "article_link": {
+            "patterns": [
+                "Baca Juga :"
+            ],
+            "selectors": [
+                ".jejakpediaMultiRelated"
+            ]
+        }
+    }
+}

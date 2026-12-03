@@ -1,0 +1,45 @@
+{
+    "path": "00028290_batubara_redaksisatu",
+    "selector": {
+        "date": {
+            "tag": ".tdb-block-inner.td-fix-index > time",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            ""
+        ],
+        "title": ".tdb-block-inner.td-fix-index > h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".tdb-author-name-wrap a"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".tdb-block-inner.td-fix-index img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".tdb-block-inner.td-fix-index p"
+        ],
+        "categories": [
+            ""
+        ],
+        "exceptions": [
+            ".tdc-row.stretch_row",
+            "style",
+            "script"
+        ],
+        "article_link": {
+            "patterns": [],
+            "selectors": []
+        }
+    }
+}

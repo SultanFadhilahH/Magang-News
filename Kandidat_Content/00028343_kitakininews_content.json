@@ -1,0 +1,50 @@
+{
+    "path": "00028343_kitakininews",
+    "selector": {
+        "date": {
+            "tag": ".nama-reporter",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            ".div-tag span.tag a"
+        ],
+        "title": "article.card--detail .card-title h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".nama-reporter a"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".card.card--detail img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".card-isi .content .pdlr15_300"
+        ],
+        "categories": [
+            "ul.menu li a.current-menu"
+        ],
+        "exceptions": [
+            ".pdlr15_300 blockquote",
+            ".pdlr15_300 script",
+            ".pdlr15_300 style",
+            ".pdlr15_300 div"
+        ],
+        "article_link": {
+            "patterns": [
+                "^https?://[a-zA-Z0-9.-]+\\.kitakininews\\.co\\.id/.*"
+            ],
+            "selectors": [
+                ".pdlr15_300 a"
+            ]
+        }
+    }
+}

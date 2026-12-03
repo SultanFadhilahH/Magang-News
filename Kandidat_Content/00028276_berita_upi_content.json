@@ -1,0 +1,42 @@
+{
+    "path": "00028276_berita_upi",
+    "selector": {
+        "date": {
+            "tag": ".text-muted.mb-3",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            ""
+        ],
+        "title": ".blog-read h3",
+        "author": {
+            "pattern": {
+                "open": "29 Oct 2026 • ",
+                "close": ""
+            },
+            "selectors": [
+                ".text-muted.mb-3"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".wp-block-image.alignfull.size-large img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".post-content p"
+        ],
+        "categories": [
+            ""
+        ],
+        "exceptions": [],
+        "article_link": {
+            "patterns": [],
+            "selectors": []
+        }
+    },
+    "tunnel_mode": "venom"
+}

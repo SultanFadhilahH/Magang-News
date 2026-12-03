@@ -1,0 +1,49 @@
+{
+    "path": "00028350_sortiraparis",
+    "selector": {
+        "date": {
+            "tag": ".published",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            ".tags a",
+            ".hashtags a"
+        ],
+        "title": "h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ""
+            ]
+        },
+        "images": [
+            {
+                "tag": ".item.active img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".article p"
+        ],
+        "categories": [],
+        "exceptions": [
+            ".read-also",
+            ".related-articles",
+            "script",
+            "style"
+        ],
+        "article_link": {
+            "patterns": [
+                "À lire aussi"
+            ],
+            "selectors": [
+                ".midroll"
+            ]
+        }
+    }
+}

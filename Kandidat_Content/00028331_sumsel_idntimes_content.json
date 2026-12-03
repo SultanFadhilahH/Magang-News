@@ -1,0 +1,45 @@
+{
+    "path": "00028331_sumsel_idntimes",
+    "selector": {
+        "date": {
+            "tag": "span[data-testid='publish-date-article'], time",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [],
+        "title": "h1[data-testid='title-article']",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".css-1j4rpr4.e1x25kii0"
+            ]
+        },
+        "images": [
+            {
+                "tag": "article img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            "#article-content p, article p"
+        ],
+        "categories": [],
+        "exceptions": [
+            "style",
+            "script",
+            ".e1umt9ha0.css-qazhly.e1liyb0j0"
+        ],
+        "article_link": {
+            "patterns": [
+                "Curated For You"
+            ],
+            "selectors": [
+                "#baca_juga"
+            ]
+        }
+    }
+}

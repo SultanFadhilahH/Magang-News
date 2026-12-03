@@ -1,0 +1,41 @@
+{
+    "path": "00028320_metropolis_batampos",
+    "selector": {
+        "date": {
+            "tag": "time.entry-date",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [],
+        "title": "h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".tdb-author-name"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".wp-caption.aligncenter img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            "div.tdb_single_content p"
+        ],
+        "categories": [],
+        "exceptions": [
+            "style",
+            "script",
+            "blockquote"
+        ],
+        "article_link": {
+            "patterns": [],
+            "selectors": []
+        }
+    }
+}

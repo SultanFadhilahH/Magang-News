@@ -1,0 +1,49 @@
+{
+    "path": "00028272_berita_itera",
+    "selector": {
+        "date": {
+            "tag": ".blog-article-byline-meta-top.flex.flex-wrap.gap-2",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            ""
+        ],
+        "title": ".blog-article-head.space-y-5 h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".blog-article-byline-name.text-sm.font-bold"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".blog-article-hero.overflow-hidden.rounded-sm.bg-gray-200.aspect-video > img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".blog-article-body.post-body.text-gray-800.leading-relaxed.w-full.min-w-0.max-w-full.break-words p"
+        ],
+        "categories": [
+            ""
+        ],
+        "exceptions": [
+            ".blog-otherlatest",
+            "style",
+            "script"
+        ],
+        "article_link": {
+            "patterns": [
+                "baca juga"
+            ],
+            "selectors": [
+                ".blog-also-read bebii-theme-also-read"
+            ]
+        }
+    }
+}

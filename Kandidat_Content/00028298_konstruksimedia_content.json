@@ -1,0 +1,47 @@
+{
+    "path": "00028298_konstruksimedia",
+    "selector": {
+        "date": {
+            "tag": "[property=\"article:published_time\"]",
+            "attr": "content",
+            "format": "yyyy-mm-dd"
+        },
+        "tags": [
+            ""
+        ],
+        "title": ".entry-header > h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".author-name.tie-icon"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".featured-area-inner img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".entry-content.entry.clearfix p"
+        ],
+        "categories": [
+            ""
+        ],
+        "exceptions": [
+            ".related-posts-list"
+        ],
+        "article_link": {
+            "patterns": [
+                "Baca juga: "
+            ],
+            "selectors": [
+                "strong"
+            ]
+        }
+    }
+}

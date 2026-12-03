@@ -1,0 +1,48 @@
+{
+    "path": "00028342_otomotif_sindonews",
+    "selector": {
+        "date": {
+            "tag": ".detail-date-artikel",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            ".topik ul li a"
+        ],
+        "title": "h1.detail-title",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".detail-nama-redaksi a"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".detail-img img",
+                "attr": "data-src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            "#detail-desc"
+        ],
+        "categories": [
+            ".breadcrumb ul li:nth-child(2) a"
+        ],
+        "exceptions": [
+            ".lihat-juga",
+            "style",
+            "script"
+        ],
+        "article_link": {
+            "patterns": [],
+            "selectors": []
+        }
+    },
+    "full_page": {
+        "page": "all"
+    }
+}

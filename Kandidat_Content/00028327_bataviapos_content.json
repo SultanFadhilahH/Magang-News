@@ -1,0 +1,47 @@
+{
+    "path": "00028327_bataviapos",
+    "selector": {
+        "date": {
+            "tag": "time.entry-date",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [],
+        "title": "h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".tdb-author-name-wrap a"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".tdb-block-inner.td-fix-index > figure > img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".td-post-content p"
+        ],
+        "categories": [],
+        "exceptions": [
+            "style",
+            "script",
+            "blockquote"
+        ],
+        "article_link": {
+            "patterns": [
+                "Baca Juga:",
+                "BACA JUGA:"
+            ],
+            "selectors": [
+                "strong",
+                "a"
+            ]
+        }
+    }
+}

@@ -1,0 +1,45 @@
+{
+    "path": "00028285_mitramabesnews",
+    "selector": {
+        "date": {
+            "tag": ".post-date.published",
+            "attr": "",
+            "format": "MMMM dd, yyyy"
+        },
+        "tags": [
+            ""
+        ],
+        "title": ".main.section h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".post-author"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".separator img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".post-body.post-content div"
+        ],
+        "categories": [
+            ""
+        ],
+        "exceptions": [
+            ".related-posts",
+            "style",
+            "script"
+        ],
+        "article_link": {
+            "patterns": [],
+            "selectors": []
+        }
+    }
+}

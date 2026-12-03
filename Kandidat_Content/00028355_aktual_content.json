@@ -1,0 +1,50 @@
+{
+    "path": "00028355_aktual",
+    "selector": {
+        "date": {
+            "tag": ".date.published",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            ".meta-tags"
+        ],
+        "title": "h1.entry-title, h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".meta-author a",
+                "meta[name='author']"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".s-feat img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".entry-content p"
+        ],
+        "categories": [
+            "a.p-category"
+        ],
+        "exceptions": [
+            ".sfoter-sec.single-related",
+            "script",
+            "style"
+        ],
+        "article_link": {
+            "patterns": [
+                "Baca Juga:"
+            ],
+            "selectors": [
+                ".uead2d953f33a7312b97f1fbab0735003"
+            ]
+        }
+    }
+}

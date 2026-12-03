@@ -1,0 +1,48 @@
+{
+    "path": "00028294_sultra_pikiran_rakyat",
+    "selector": {
+        "date": {
+            "tag": ".date_detail",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            ""
+        ],
+        "title": ".read__title > h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".read__info__author a"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".photo img",
+                "attr": "data-src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".read__content.clearfix p"
+        ],
+        "categories": [
+            ""
+        ],
+        "exceptions": [
+            ".read__related.mt1.clearfix",
+            "style",
+            "script"
+        ],
+        "article_link": {
+            "patterns": [],
+            "selectors": []
+        }
+    },
+    "full_page": {
+        "page": "all"
+    }
+}

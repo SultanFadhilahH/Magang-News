@@ -1,0 +1,50 @@
+{
+    "path": "00028348_jatim_akurat",
+    "selector": {
+        "date": {
+            "tag": "time",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            "a[href*='/tag/']",
+            "a[href*='/topic/']"
+        ],
+        "title": "h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ""
+            ]
+        },
+        "images": [
+            {
+                "tag": ".space-y-6 img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".mb-2 p"
+        ],
+        "categories": [
+            ""
+        ],
+        "exceptions": [
+            ".related-articles",
+            "script",
+            "style"
+        ],
+        "article_link": {
+            "patterns": [
+                ""
+            ],
+            "selectors": [
+                ""
+            ]
+        }
+    }
+}

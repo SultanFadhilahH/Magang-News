@@ -1,0 +1,46 @@
+{
+    "path": "00028283_portalberita_lumajangkab",
+    "selector": {
+        "date": {
+            "tag": ".f1-s-3 ",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            ""
+        ],
+        "title": ".m-t--40.p-t-65.p-b-40 h5",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ""
+            ]
+        },
+        "images": [
+            {
+                "tag": ".col-md-10.m-auto img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".col-md-12 p"
+        ],
+        "categories": [
+            ""
+        ],
+        "exceptions": [
+            ".p-b-23",
+            "style",
+            "script"
+        ],
+        "article_link": {
+            "patterns": [],
+            "selectors": []
+        }
+    },
+    "tunnel_mode": "venom"
+}

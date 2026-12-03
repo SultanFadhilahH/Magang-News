@@ -1,0 +1,39 @@
+{
+    "path": "00028337_ligaindonesiabaru",
+    "selector": {
+        "date": {
+            "tag": ".titles.no-margin span",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [],
+        "title": ".titles.no-margin h2",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": []
+        },
+        "images": [
+            {
+                "tag": ".col-lg-8 img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".info-panel p"
+        ],
+        "categories": [],
+        "exceptions": [
+            "style",
+            "script",
+            ".post-item"
+        ],
+        "article_link": {
+            "patterns": [],
+            "selectors": []
+        }
+    }
+}
