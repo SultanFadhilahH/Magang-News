@@ -1,0 +1,26 @@
+{
+    "url": "https://www.sortiraparis.com/",
+    "path": "00028350_sortiraparis",
+    "selector": {
+        "url": {
+            "tag": "div.title a",
+            "prefix": "https://www.sortiraparis.com"
+        },
+        "meta": {
+            "img": {
+                "tag": "div.image img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ""
+            },
+            "category": {
+                "tag": "div.category span"
+            }
+        },
+        "title": {
+            "tag": "div.title a"
+        },
+        "container": "div.slider-part .slides div.col-xs-12"
+    }
+}

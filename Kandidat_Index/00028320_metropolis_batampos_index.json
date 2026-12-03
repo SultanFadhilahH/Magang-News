@@ -1,0 +1,26 @@
+{
+    "url": "https://metropolis.batampos.co.id/",
+    "path": "00028320_metropolis_batampos",
+    "selector": {
+        "url": {
+            "tag": "h3 > a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".entry-thumb.td-thumb-css ",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".entry-date.updated.td-module-date"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": "h3"
+        },
+        "container": ".td_block_inner.td-mc1-wrap .td-module-container.td-category-pos-image"
+    }
+}

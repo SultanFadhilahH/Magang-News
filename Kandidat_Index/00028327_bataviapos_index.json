@@ -1,0 +1,26 @@
+{
+    "url": "https://bataviapos.id/",
+    "path": "00028327_bataviapos",
+    "selector": {
+        "url": {
+            "tag": "h3.entry-title > a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".entry-thumb",
+                "prefix": ""
+            },
+            "time": {
+                "tag": "time.entry-date"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": "h3.entry-title"
+        },
+        "container": ".td_module_wrap"
+    }
+}

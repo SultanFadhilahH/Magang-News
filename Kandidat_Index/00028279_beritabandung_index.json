@@ -1,0 +1,26 @@
+{
+    "url": "https://beritabandung.id/",
+    "path": "00028279_beritabandung",
+    "selector": {
+        "url": {
+            "tag": "h3 > a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".td-module-thumb",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".entry-date.updated.td-module-date"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": ".td-module-meta-info.td-module-meta-info-bottom > h3"
+        },
+        "container": ".td_block_inner.tdb-block-inner.td-fix-index .tdb_module_loop_2.td_module_wrap.td-animation-stack.td-cpt-post"
+    }
+}

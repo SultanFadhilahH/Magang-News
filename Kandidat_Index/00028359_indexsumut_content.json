@@ -1,0 +1,43 @@
+{
+    "path": "00028359_indexsumut",
+    "selector": {
+        "date": {
+            "tag": ".main-single-date",
+            "attr": "",
+            "format": "MMMM dd, yyyy"
+        },
+        "tags": [],
+        "title": ".main-single-title h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": []
+        },
+        "images": [
+            {
+                "tag": ".main-single-featured-image img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".main-single-content p"
+        ],
+        "categories": [],
+        "exceptions": [
+            ".main-single-related",
+            "script",
+            "style"
+        ],
+        "article_link": {
+            "patterns": [
+                ""
+            ],
+            "selectors": [
+                ""
+            ]
+        }
+    }
+}

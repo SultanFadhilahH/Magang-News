@@ -1,0 +1,26 @@
+{
+    "url": "https://konstruksimedia.com/",
+    "path": "00028298_konstruksimedia",
+    "selector": {
+        "url": {
+            "tag": "h2 > a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".post-item.tie-standard img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".date.meta-item.tie-icon"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": ".post-details h2"
+        },
+        "container": ".container-wrapper .post-details"
+    }
+}

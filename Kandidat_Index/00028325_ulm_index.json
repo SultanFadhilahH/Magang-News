@@ -1,0 +1,27 @@
+{
+    "url": "https://ulm.ac.id/",
+    "path": "00028325_ulm",
+    "selector": {
+        "url": {
+            "tag": "h4.title > a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".image img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".date"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": "h4.title"
+        },
+        "container": ".item-post"
+    },
+    "tunnel_mode": "venom"
+}

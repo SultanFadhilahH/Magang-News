@@ -1,0 +1,26 @@
+{
+    "url": "https://berita.liputan6.com/",
+    "path": "00028268_berita_liputan6",
+    "selector": {
+        "url": {
+            "tag": "h4 > a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".articles--iridescent-list--text-item__figure-thumbnail img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".articles--iridescent-list--text-item__datetime"
+            },
+            "category": {
+                "tag": ".articles--iridescent-list--text-item__category"
+            }
+        },
+        "title": {
+            "tag": ".articles--iridescent-list--text-item__header h4"
+        },
+        "container": ".articles #article_8323788"
+    }
+}

@@ -1,0 +1,26 @@
+{
+    "url": "https://www.ligaindonesiabaru.com/",
+    "path": "00028337_ligaindonesiabaru",
+    "selector": {
+        "url": {
+            "tag": "h5 a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".img-hover img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".data-info"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": "h5 a"
+        },
+        "container": ".post-item"
+    }
+}

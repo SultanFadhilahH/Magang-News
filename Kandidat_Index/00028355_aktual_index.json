@@ -1,0 +1,26 @@
+{
+    "url": "https://aktual.co.id/",
+    "path": "00028355_aktual",
+    "selector": {
+        "url": {
+            "tag": "h3.entry-title a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".p-featured img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": "time.published"
+            },
+            "category": {
+                "tag": "a.p-category"
+            }
+        },
+        "title": {
+            "tag": "h3.entry-title a"
+        },
+        "container": ".p-wrap.p-list"
+    }
+}

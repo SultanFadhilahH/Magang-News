@@ -1,0 +1,27 @@
+{
+    "url": "https://jatim.jpnn.com/",
+    "path": "00028310_jatim_jpnn",
+    "selector": {
+        "url": {
+            "tag": "h3 > a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".content img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".rev-h6 span"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": ".content > h3"
+        },
+        "container": ".border-box .content-list"
+    },
+    "tunnel_mode": "venom"
+}

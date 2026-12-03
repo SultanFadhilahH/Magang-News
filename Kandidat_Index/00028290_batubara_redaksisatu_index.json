@@ -1,0 +1,26 @@
+{
+    "url": "https://batubara.redaksisatu.id/",
+    "path": "00028290_batubara_redaksisatu",
+    "selector": {
+        "url": {
+            "tag": "h3 > a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": "img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".td-post-date"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": "h3"
+        },
+        "container": ".wpb_wrapper "
+    }
+}

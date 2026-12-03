@@ -1,0 +1,26 @@
+{
+    "url": "https://pohuwato.bawaslu.go.id/",
+    "path": "00028333_pohuwato_bawaslu",
+    "selector": {
+        "url": {
+            "tag": ".views-field-title a",
+            "prefix": "https://pohuwato.bawaslu.go.id"
+        },
+        "meta": {
+            "img": {
+                "tag": ".gambar-berita img",
+                "prefix": "https://pohuwato.bawaslu.go.id"
+            },
+            "time": {
+                "tag": "time"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": ".views-field-title a"
+        },
+        "container": ".swiper-slide.views-row"
+    }
+}

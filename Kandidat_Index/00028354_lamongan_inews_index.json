@@ -1,0 +1,26 @@
+{
+    "url": "https://lamongan.inews.id/",
+    "path": "00028354_lamongan_inews",
+    "selector": {
+        "url": {
+            "tag": "h4.cardTitle a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": "img.thumbCard",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".postTime"
+            },
+            "category": {
+                "tag": ".kanal"
+            }
+        },
+        "title": {
+            "tag": "h4.cardTitle a"
+        },
+        "container": "article.cardArticle"
+    }
+}

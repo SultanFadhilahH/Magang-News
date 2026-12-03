@@ -1,0 +1,26 @@
+{
+    "url": "https://otomotif.sindonews.com/",
+    "path": "00028342_otomotif_sindonews",
+    "selector": {
+        "url": {
+            "tag": "a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": "img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".date-article"
+            },
+            "category": {
+                "tag": ".sub-kanal"
+            }
+        },
+        "title": {
+            "tag": ".title-article"
+        },
+        "container": "div.list-article"
+    }
+}

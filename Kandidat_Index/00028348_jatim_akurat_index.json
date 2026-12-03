@@ -1,0 +1,26 @@
+{
+    "url": "https://jatim.akurat.co/",
+    "path": "00028348_jatim_akurat",
+    "selector": {
+        "url": {
+            "tag": "h3 a",
+            "prefix": "https://jatim.akurat.co"
+        },
+        "meta": {
+            "img": {
+                "tag": "img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": "time"
+            },
+            "category": {
+                "tag": "a.text-brand1"
+            }
+        },
+        "title": {
+            "tag": "h3 a"
+        },
+        "container": "div.flex.gap-3.lg\\:gap-4"
+    }
+}

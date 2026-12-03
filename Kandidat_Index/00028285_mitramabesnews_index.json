@@ -1,0 +1,26 @@
+{
+    "url": "https://www.mitramabesnews.id/",
+    "path": "00028285_mitramabesnews",
+    "selector": {
+        "url": {
+            "tag": "h2 > a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".rcimg img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".post-meta"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": ".post-info h2"
+        },
+        "container": ".blog-posts.hfeed .blog-post.hentry.mediapost"
+    }
+}

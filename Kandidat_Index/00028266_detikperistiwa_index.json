@@ -1,0 +1,26 @@
+{
+    "url": "https://detikperistiwa.co.id/",
+    "path": "00028266_detikperistiwa",
+    "selector": {
+        "url": {
+            "tag": "h2 > a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".post-thumbnail > img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".meta-content"
+            },
+            "category": {
+                "tag": ".cat-links-content"
+            }
+        },
+        "title": {
+            "tag": ".entry-title"
+        },
+        "container": "#infinite-container .box-item"
+    }
+}

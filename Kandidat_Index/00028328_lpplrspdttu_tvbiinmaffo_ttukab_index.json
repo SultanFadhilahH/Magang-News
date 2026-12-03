@@ -1,0 +1,26 @@
+{
+    "url": "https://lpplrspdttu-tvbiinmaffo.ttukab.go.id/",
+    "path": "00028328_lpplrspdttu_tvbiinmaffo_ttukab",
+    "selector": {
+        "url": {
+            "tag": "h3.entry-title > a, h2.entry-title > a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".post-img img, img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".entry-date, time"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": "h3.entry-title, h2.entry-title"
+        },
+        "container": "article.post"
+    }
+}

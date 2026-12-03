@@ -1,0 +1,26 @@
+{
+    "url": "https://kepri.batampos.co.id/",
+    "path": "00028305_kepri_batampos",
+    "selector": {
+        "url": {
+            "tag": "h3 > a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".td-image-container",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".entry-date.updated.td-module-date"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": ".td-module-meta-info > h3"
+        },
+        "container": ".wpb_wrapper .td_module_flex.td_module_flex_1.td_module_wrap.td-animation-stack.td-cpt-post"
+    }
+}

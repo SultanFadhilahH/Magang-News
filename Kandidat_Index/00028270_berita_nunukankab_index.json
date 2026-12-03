@@ -1,0 +1,26 @@
+{
+    "url": "https://berita.nunukankab.go.id/",
+    "path": "00028270_berita_nunukankab",
+    "selector": {
+        "url": {
+            "tag": "h2 > a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".post-gallery gardient > img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".fa.fa-clock-o > b"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": ".post-title > h2"
+        },
+        "container": ".container .col-md-3"
+    }
+}

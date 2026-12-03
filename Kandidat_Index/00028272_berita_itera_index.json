@@ -1,0 +1,26 @@
+{
+    "url": "https://berita.itera.ac.id/",
+    "path": "00028272_berita_itera",
+    "selector": {
+        "url": {
+            "tag": "a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": "img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".mt-3.text-xs.text-gray-500.font-sans"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": "h2"
+        },
+        "container": ".blog-posts-list.divide-y.divide-transparent article"
+    }
+}

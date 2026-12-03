@@ -1,0 +1,27 @@
+{
+    "url": "https://portalberita.lumajangkab.go.id/",
+    "path": "00028283_portalberita_lumajangkab",
+    "selector": {
+        "url": {
+            "tag": "h5 > a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".flex-wr-sb-s.p-t-40.p-b-15.how-bor2 img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".cl8.p-b-5"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": ".size-w-9.w-full-sr575.m-b-15 > h5"
+        },
+        "container": ".p-r-10.p-r-0-sr991.p-t-15 .flex-wr-sb-s.p-t-40.p-b-15.how-bor2"
+    },
+    "tunnel_mode": "venom"
+}

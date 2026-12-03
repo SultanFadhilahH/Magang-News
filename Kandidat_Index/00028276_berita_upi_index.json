@@ -1,0 +1,27 @@
+{
+    "url": "https://berita.upi.edu/",
+    "path": "00028276_berita_upi",
+    "selector": {
+        "url": {
+            "tag": ".col-md-4 > a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".overflow-hidden.mb-3.position-relative > img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".small.text-muted"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": ".p-4.d-flex.align-items-start.mb-3 h5"
+        },
+        "container": ".row.g-4.gy-5 .col-md-4"
+    },
+    "tunnel_mode": "venom"
+}

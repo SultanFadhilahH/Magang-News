@@ -1,0 +1,26 @@
+{
+    "url": "https://www.kitakininews.co.id/",
+    "path": "00028343_kitakininews",
+    "selector": {
+        "url": {
+            "tag": "h2.card-title a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": "figure.card-image",
+                "prefix": ""
+            },
+            "time": {
+                "tag": "time.card-time"
+            },
+            "category": {
+                "tag": "span.card-label"
+            }
+        },
+        "title": {
+            "tag": "h2.card-title a"
+        },
+        "container": ".leftbig .mainside article.card"
+    }
+}

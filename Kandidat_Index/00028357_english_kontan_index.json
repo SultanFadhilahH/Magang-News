@@ -1,0 +1,26 @@
+{
+    "url": "https://english.kontan.co.id/",
+    "path": "00028357_english_kontan",
+    "selector": {
+        "url": {
+            "tag": "h2.jdl_lst a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": "img.photolink",
+                "prefix": ""
+            },
+            "time": {
+                "tag": "span.gr_ls"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": "h2.jdl_lst a"
+        },
+        "container": "div.list_nws li"
+    }
+}

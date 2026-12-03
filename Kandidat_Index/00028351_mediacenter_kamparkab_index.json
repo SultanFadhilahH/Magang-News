@@ -1,0 +1,26 @@
+{
+    "url": "https://mediacenter.kamparkab.go.id/",
+    "path": "00028351_mediacenter_kamparkab",
+    "selector": {
+        "url": {
+            "tag": ".card__post__title h5 a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": "img.img-fluid",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".card__post__author-info span"
+            },
+            "category": {
+                "tag": ".card__post__category a"
+            }
+        },
+        "title": {
+            "tag": ".card__post__title h5 a span.judul"
+        },
+        "container": ".card__post.artikel"
+    }
+}

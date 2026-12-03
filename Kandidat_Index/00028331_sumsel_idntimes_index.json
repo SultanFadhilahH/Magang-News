@@ -1,0 +1,26 @@
+{
+    "url": "https://sumsel.idntimes.com/",
+    "path": "00028331_sumsel_idntimes",
+    "selector": {
+        "url": {
+            "tag": "a[href*='/news/']",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": "img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": "span[data-testid='publish-date-article']"
+            },
+            "category": {
+                "tag": "span[data-cy='ds-card-article-category']"
+            }
+        },
+        "title": {
+            "tag": "h3[data-testid='title-article']"
+        },
+        "container": "article"
+    }
+}

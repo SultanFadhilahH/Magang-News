@@ -1,0 +1,26 @@
+{
+    "url": "https://banten.viva.co.id/",
+    "path": "00028330_banten_viva",
+    "selector": {
+        "url": {
+            "tag": "a.article-list-title",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".article-list-thumb img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".article-list-date span"
+            },
+            "category": {
+                "tag": ".article-list-cate h3"
+            }
+        },
+        "title": {
+            "tag": ".article-list-title h2"
+        },
+        "container": ".article-list-row"
+    }
+}

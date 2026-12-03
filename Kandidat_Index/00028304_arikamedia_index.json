@@ -1,0 +1,26 @@
+{
+    "url": "https://arikamedia.id/",
+    "path": "00028304_arikamedia",
+    "selector": {
+        "url": {
+            "tag": "h2 > a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".box-item img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".entry-date.published"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": ".box-content > h2"
+        },
+        "container": ".col-md-8 .box-item"
+    }
+}

@@ -1,0 +1,27 @@
+{
+    "url": "https://tribratanews.restulungagung.jatim.polri.go.id/",
+    "path": "00028335_tribratanews_restulungagung_jatim_polri",
+    "selector": {
+        "url": {
+            "tag": "h3.title a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".item-image-wrapper img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ""
+            },
+            "category": {
+                "tag": ".badge-modern"
+            }
+        },
+        "title": {
+            "tag": "h3.title a"
+        },
+        "container": ".post-item-modern"
+    },
+    "tunnel_mode": "venom"
+}

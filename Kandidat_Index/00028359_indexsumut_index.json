@@ -1,0 +1,26 @@
+{
+    "url": "https://indexsumut.com/",
+    "path": "00028359_indexsumut",
+    "selector": {
+        "url": {
+            "tag": "h2.post-main-title a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".post-main-image img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".post-main-datapost span"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": "h2.post-main-title a"
+        },
+        "container": "article.post-main"
+    }
+}
