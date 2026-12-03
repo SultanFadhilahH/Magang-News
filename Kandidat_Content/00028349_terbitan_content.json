@@ -1,0 +1,50 @@
+{
+    "path": "00028349_terbitan",
+    "selector": {
+        "date": {
+            "tag": "time",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            ".taxonomy-post_tag.vf-artikel__tag.vt-tag.wp-block-post-terms"
+        ],
+        "title": "h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".vt-meta__pewarta.wp-block-post-author-name"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".wp-block-post-featured-image > img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".entry-content p",
+            "article p"
+        ],
+        "categories": [
+            ""
+        ],
+        "exceptions": [
+            ".wp-block-group.vc-terkait.is-layout-flow.wp-block-group-is-layout-flow",
+            "style",
+            "script"
+        ],
+        "article_link": {
+            "patterns": [
+                "Baca Juga :"
+            ],
+            "selectors": [
+                ".bacajuga"
+            ]
+        }
+    }
+}

@@ -1,0 +1,49 @@
+{
+    "path": "00028318_brigadepasopati",
+    "selector": {
+        "date": {
+            "tag": ".c-bottom",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            ""
+        ],
+        "title": "h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".c-author"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".post-image > a > img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".desc p"
+        ],
+        "categories": [
+            ""
+        ],
+        "exceptions": [
+            ".related-post",
+            "style",
+            "script"
+        ],
+        "article_link": {
+            "patterns": [
+                "Baca juga: "
+            ],
+            "selectors": [
+                ".c-also-read.c-default"
+            ]
+        }
+    }
+}

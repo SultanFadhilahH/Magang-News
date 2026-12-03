@@ -1,0 +1,49 @@
+{
+    "path": "00028399_memoindonesia",
+    "selector": {
+        "date": {
+            "tag": "time",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            ".tags-list.h5"
+        ],
+        "title": "h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".meta-el.meta-author"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".featured-lightbox-trigger > img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".entry-content.rbct.clearfix.is-highlight-shares p"
+        ],
+        "categories": [
+            ""
+        ],
+        "exceptions": [
+            ".sfoter-sec.single-related ",
+            "style",
+            "script"
+        ],
+        "article_link": {
+            "patterns": [
+                "Baca Juga:"
+            ],
+            "selectors": [
+                ".u6882a3495049fc1548290125ff046bed"
+            ]
+        }
+    }
+}

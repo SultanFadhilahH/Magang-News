@@ -1,0 +1,48 @@
+{
+    "path": "00028374_m_radarnonstop",
+    "selector": {
+        "date": {
+            "tag": ".read__date",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            ""
+        ],
+        "title": "h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ""
+            ]
+        },
+        "images": [
+            {
+                "tag": ".wrap-photo > img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".contentArticle.box-shadow-new p"
+        ],
+        "categories": [
+            ""
+        ],
+        "exceptions": [
+            "style",
+            "script"
+        ],
+        "article_link": {
+            "patterns": [
+                "BERITA TERKAIT : "
+            ],
+            "selectors": [
+                "strong"
+            ]
+        }
+    }
+}

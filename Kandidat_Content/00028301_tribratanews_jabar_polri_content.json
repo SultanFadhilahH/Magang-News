@@ -1,0 +1,45 @@
+{
+    "path": "00028301_tribratanews_jabar_polri",
+    "selector": {
+        "date": {
+            "tag": ".posted-on",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            ""
+        ],
+        "title": "h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".posted-author"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".single-post-thumb-wrap> img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".entry-content p"
+        ],
+        "categories": [
+            ""
+        ],
+        "exceptions": [
+            ".single-related",
+            "style",
+            "script"
+        ],
+        "article_link": {
+            "patterns": [],
+            "selectors": []
+        }
+    }
+}

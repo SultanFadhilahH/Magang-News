@@ -1,0 +1,47 @@
+{
+    "path": "00028332_jabar_infotren",
+    "selector": {
+        "date": {
+            "tag": ".mb-0.text-muted",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            ".post-tags-section.mt-3.mb-4"
+        ],
+        "title": "h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".mb-0.fw-semibold"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".featured-image-wrapper > img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".post-content.mb-4 p"
+        ],
+        "categories": [
+            ""
+        ],
+        "exceptions": [
+            ".baca-juga-card",
+            "style",
+            "script"
+        ],
+        "article_link": {
+            "patterns": [
+                ""
+            ],
+            "selectors": []
+        }
+    }
+}

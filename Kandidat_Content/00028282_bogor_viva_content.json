@@ -1,0 +1,47 @@
+{
+    "path": "00028282_bogor_viva",
+    "selector": {
+        "date": {
+            "tag": ".main-content-date",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [],
+        "title": "h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                "span",
+                "a"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".mci-frame > a > picture > img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            "article p",
+            "div p"
+        ],
+        "categories": [],
+        "exceptions": [
+            "style",
+            "script",
+            "iframe"
+        ],
+        "article_link": {
+            "patterns": [
+                "Baca Juga"
+            ],
+            "selectors": [
+                "a"
+            ]
+        }
+    }
+}

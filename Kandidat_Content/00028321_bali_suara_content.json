@@ -1,0 +1,49 @@
+{
+    "path": "00028321_bali_suara",
+    "selector": {
+        "date": {
+            "tag": ".date-article",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            ".list-tag"
+        ],
+        "title": "h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".writer"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".img-cover > picture > img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".detail-content.detail-berita p"
+        ],
+        "categories": [
+            ""
+        ],
+        "exceptions": [
+            ".headline-middle-content-y",
+            "style",
+            "script"
+        ],
+        "article_link": {
+            "patterns": [
+                "Baca Juga:"
+            ],
+            "selectors": [
+                ".baca-juga-new"
+            ]
+        }
+    }
+}

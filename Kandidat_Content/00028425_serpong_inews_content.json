@@ -1,0 +1,52 @@
+{
+    "path": "00028425_serpong_inews",
+    "selector": {
+        "date": {
+            "tag": ".createdAt",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            ".tagList"
+        ],
+        "title": "h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".authorList"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".headerImg > img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".bodyArticleWrapper p"
+        ],
+        "categories": [
+            ""
+        ],
+        "exceptions": [
+            "",
+            "style",
+            "script"
+        ],
+        "article_link": {
+            "patterns": [
+                "Baca Juga"
+            ],
+            "selectors": [
+                ".bacaJuga"
+            ]
+        }
+    },
+    "full_page": {
+        "page": "all"
+    }
+}

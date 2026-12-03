@@ -1,0 +1,45 @@
+{
+    "path": "00028336_wartaindonesianews",
+    "selector": {
+        "date": {
+            "tag": ".post-date.published",
+            "attr": "",
+            "format": "MMMM dd, yyyy"
+        },
+        "tags": [
+            ".post-labels"
+        ],
+        "title": "h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".post-author"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".separator > a > img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".post-body.post-content p"
+        ],
+        "categories": [
+            ""
+        ],
+        "exceptions": [
+            ".related-posts",
+            "style",
+            "script"
+        ],
+        "article_link": {
+            "patterns": [],
+            "selectors": []
+        }
+    }
+}

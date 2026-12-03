@@ -1,0 +1,45 @@
+{
+    "path": "00028334_kaltim_indeksmedia",
+    "selector": {
+        "date": {
+            "tag": "time",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            ".post-tag"
+        ],
+        "title": "h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".author-name"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".image-box > a > img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".post-detail.notfull p"
+        ],
+        "categories": [
+            ""
+        ],
+        "exceptions": [
+            ".widget.list",
+            "style",
+            "script"
+        ],
+        "article_link": {
+            "patterns": [],
+            "selectors": []
+        }
+    }
+}

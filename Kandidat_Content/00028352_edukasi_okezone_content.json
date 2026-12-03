@@ -1,0 +1,52 @@
+{
+    "path": "00028352_edukasi_okezone",
+    "selector": {
+        "date": {
+            "tag": ".journalist > span",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            ".box-tag"
+        ],
+        "title": "h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".journalist > a"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".img-article > img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".c-detail.read p"
+        ],
+        "categories": [
+            ""
+        ],
+        "exceptions": [
+            ".brt-terkait",
+            "style",
+            "script"
+        ],
+        "article_link": {
+            "patterns": [
+                "Baca Juga:"
+            ],
+            "selectors": [
+                "#baca-juga"
+            ]
+        }
+    },
+    "full_page": {
+        "page": "all"
+    }
+}

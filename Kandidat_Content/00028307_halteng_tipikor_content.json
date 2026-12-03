@@ -1,0 +1,49 @@
+{
+    "path": "00028307_halteng_tipikor",
+    "selector": {
+        "date": {
+            "tag": ".tanggal",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            ""
+        ],
+        "title": "h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ""
+            ]
+        },
+        "images": [
+            {
+                "tag": ".single-content > p > img",
+                "attr": "data-src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".single-article-text p"
+        ],
+        "categories": [
+            ""
+        ],
+        "exceptions": [
+            ".related-post-wrap",
+            "style",
+            "script"
+        ],
+        "article_link": {
+            "patterns": [
+                "READ"
+            ],
+            "selectors": [
+                ".ub1e69be0bd622ac3b6461d1fe376ef73"
+            ]
+        }
+    }
+}

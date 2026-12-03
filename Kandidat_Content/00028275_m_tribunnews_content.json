@@ -1,0 +1,49 @@
+{
+    "path": "00028275_m_tribunnews",
+    "selector": {
+        "date": {
+            "tag": "time",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            ""
+        ],
+        "title": "h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                "#penulis"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".ovh .glightbox > img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".side-article.txt-article.multi-fontsize.editcontent p"
+        ],
+        "categories": [
+            ""
+        ],
+        "exceptions": [
+            ".mgbox",
+            "style",
+            "script"
+        ],
+        "article_link": {
+            "patterns": [
+                "Baca juga: "
+            ],
+            "selectors": [
+                ".baca"
+            ]
+        }
+    }
+}

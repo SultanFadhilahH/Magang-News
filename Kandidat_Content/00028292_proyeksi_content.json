@@ -1,0 +1,49 @@
+{
+    "path": "00028292_proyeksi",
+    "selector": {
+        "date": {
+            "tag": ".tanggal-single",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            ".tagname"
+        ],
+        "title": "h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".nama-penulis"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".foto-utama > a > img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".single-article-text p"
+        ],
+        "categories": [
+            ""
+        ],
+        "exceptions": [
+            ".desktop-berita-terbaru",
+            "style",
+            "script"
+        ],
+        "article_link": {
+            "patterns": [
+                "Baca Juga :"
+            ],
+            "selectors": [
+                ".baca-juga"
+            ]
+        }
+    }
+}

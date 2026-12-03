@@ -1,0 +1,45 @@
+{
+    "path": "00028297_news_elharamainwisata",
+    "selector": {
+        "date": {
+            "tag": "time",
+            "attr": "",
+            "format": "MMMM dd, yyyy"
+        },
+        "tags": [
+            ".gb-element-0190eb42"
+        ],
+        "title": "h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".gb-headline-text"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".gb-element-fdac9640 > figure > img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".dynamic-entry-content p "
+        ],
+        "categories": [
+            ".gb-text"
+        ],
+        "exceptions": [
+            ".gb-element-79fff9c5",
+            "style",
+            "scipt"
+        ],
+        "article_link": {
+            "patterns": [],
+            "selectors": []
+        }
+    }
+}

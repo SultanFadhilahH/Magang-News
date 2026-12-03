@@ -1,0 +1,49 @@
+{
+    "path": "00028339_health_tribunnews",
+    "selector": {
+        "date": {
+            "tag": ".date-article span",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            ".tag_article"
+        ],
+        "title": "h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ""
+            ]
+        },
+        "images": [
+            {
+                "tag": ".ovh imgfull_div > a > img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".article-content-body__item-content p"
+        ],
+        "categories": [
+            ""
+        ],
+        "exceptions": [
+            ".mgbox",
+            "style",
+            "script"
+        ],
+        "article_link": {
+            "patterns": [
+                "Baca juga: "
+            ],
+            "selectors": [
+                ".baca"
+            ]
+        }
+    }
+}

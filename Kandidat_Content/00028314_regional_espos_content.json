@@ -1,0 +1,49 @@
+{
+    "path": "00028314_regional_espos",
+    "selector": {
+        "date": {
+            "tag": ".date.d-inline-flex",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            ".tag-list"
+        ],
+        "title": "h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".author.list-inline"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".post-img > a > img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".single-content.col-12.col-lg-11 p"
+        ],
+        "categories": [
+            ""
+        ],
+        "exceptions": [
+            ".row.row-cols-1.row-cols-lg-2",
+            "style",
+            "script"
+        ],
+        "article_link": {
+            "patterns": [
+                "Baca Juga"
+            ],
+            "selectors": [
+                ".baca-juga-wrapt"
+            ]
+        }
+    }
+}

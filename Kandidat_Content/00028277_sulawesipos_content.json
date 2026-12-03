@@ -1,0 +1,49 @@
+{
+    "path": "00028277_sulawesipos",
+    "selector": {
+        "date": {
+            "tag": "time",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            ""
+        ],
+        "title": "h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ""
+            ]
+        },
+        "images": [
+            {
+                "tag": ".tdb-block-inner.td-fix-index > figure > img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".tdb-block-inner.td-fix-index p"
+        ],
+        "categories": [
+            ""
+        ],
+        "exceptions": [
+            ".tdi_118",
+            "style",
+            "script"
+        ],
+        "article_link": {
+            "patterns": [
+                "BACA JUGA:"
+            ],
+            "selectors": [
+                ".ctaText"
+            ]
+        }
+    }
+}

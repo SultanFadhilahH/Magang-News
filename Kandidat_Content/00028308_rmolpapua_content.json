@@ -1,0 +1,49 @@
+{
+    "path": "00028308_rmolpapua",
+    "selector": {
+        "date": {
+            "tag": "time",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            ".flex.flex-wrap.gap-2"
+        ],
+        "title": "h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".truncate"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".space-y-8 > figure > img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".prose p"
+        ],
+        "categories": [
+            ".flex.items-center.gap-2 > a"
+        ],
+        "exceptions": [
+            ".space-y-5.pb-10",
+            "style",
+            "script"
+        ],
+        "article_link": {
+            "patterns": [
+                "Baca Juga:"
+            ],
+            "selectors": [
+                ".related-news"
+            ]
+        }
+    }
+}

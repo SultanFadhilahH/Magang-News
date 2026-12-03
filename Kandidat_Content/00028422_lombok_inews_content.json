@@ -1,0 +1,50 @@
+{
+    "path": "00028422_lombok_inews",
+    "selector": {
+        "date": {
+            "tag": ".createdAt",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            ".tags"
+        ],
+        "title": "h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".authorList"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".headerImg > img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".bodyArticleWrapper p"
+        ],
+        "categories": [
+            ""
+        ],
+        "exceptions": [
+            ".widgetListArticle.col"
+        ],
+        "article_link": {
+            "patterns": [
+                "Baca Juga"
+            ],
+            "selectors": [
+                ".bacaJuga"
+            ]
+        }
+    },
+    "full_page": {
+        "page": "all"
+    }
+}

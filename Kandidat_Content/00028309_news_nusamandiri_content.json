@@ -1,0 +1,49 @@
+{
+    "path": "00028309_news_nusamandiri",
+    "selector": {
+        "date": {
+            "tag": "time",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            ""
+        ],
+        "title": "h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".author-name.author"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".post-thumbnail > img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".post-content.entry-content p"
+        ],
+        "categories": [
+            ""
+        ],
+        "exceptions": [
+            ".nze-relposts",
+            "style",
+            "script"
+        ],
+        "article_link": {
+            "patterns": [
+                "Baca juga:"
+            ],
+            "selectors": [
+                "strong"
+            ]
+        }
+    }
+}

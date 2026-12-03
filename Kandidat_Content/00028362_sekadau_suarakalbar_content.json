@@ -1,0 +1,45 @@
+{
+    "path": "00028362_sekadau_suarakalbar",
+    "selector": {
+        "date": {
+            "tag": ".post-header.meta",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            ""
+        ],
+        "title": "h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ""
+            ]
+        },
+        "images": [
+            {
+                "tag": "",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".post-body.entry-content p"
+        ],
+        "categories": [
+            ""
+        ],
+        "exceptions": [
+            ".related-postbwrap",
+            "style",
+            "script"
+        ],
+        "article_link": {
+            "patterns": [],
+            "selectors": []
+        }
+    }
+}

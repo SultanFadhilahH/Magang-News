@@ -1,0 +1,54 @@
+{
+    "path": "00028269_news_fin",
+    "selector": {
+        "date": {
+            "tag": ".fin-byline-meta",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            ".fin-tags"
+        ],
+        "title": "h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".fin-byline-who"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".fin-article-figure > img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            "article p",
+            ".content p"
+        ],
+        "categories": [
+            ".fin-kicker"
+        ],
+        "exceptions": [
+            ".fin-sec",
+            "style",
+            "script"
+        ],
+        "article_link": {
+            "patterns": [
+                "Baca Juga"
+            ],
+            "selectors": [
+                ".card.border-0.shadow-sm.rounded-3.p-2.mb-2"
+            ]
+        }
+    },
+    "full_page": {
+        "page": "all"
+    },
+    "tunnel_mode": "venom"
+}

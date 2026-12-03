@@ -1,0 +1,49 @@
+{
+    "path": "00028427_spotlight_indozone",
+    "selector": {
+        "date": {
+            "tag": ".meta-info",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            ".tags-group"
+        ],
+        "title": "h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".author"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".article-ct > p > strong > img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".article-ct p"
+        ],
+        "categories": [
+            ".kanal.spotlight"
+        ],
+        "exceptions": [
+            ".mt-4.mb-8",
+            "style",
+            "script"
+        ],
+        "article_link": {
+            "patterns": [
+                "Baca juga: "
+            ],
+            "selectors": [
+                ".read__others"
+            ]
+        }
+    }
+}

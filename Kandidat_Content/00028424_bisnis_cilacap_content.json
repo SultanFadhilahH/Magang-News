@@ -1,0 +1,52 @@
+{
+    "path": "00028424_bisnis_cilacap",
+    "selector": {
+        "date": {
+            "tag": "time",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            ".tags-links.heading-text"
+        ],
+        "title": "h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".meta-content.cinfo-content-metasingle"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".post-thumbnail.cinfo-thumbnail-single > img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".entry-content.entry-content-single.clearfix p"
+        ],
+        "categories": [
+            ""
+        ],
+        "exceptions": [
+            ".cinfo-related-post",
+            "style",
+            "script"
+        ],
+        "article_link": {
+            "patterns": [
+                "Baca juga: "
+            ],
+            "selectors": [
+                ".artikelterkait"
+            ]
+        }
+    },
+    "full_page": {
+        "page": "all"
+    }
+}

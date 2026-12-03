@@ -1,0 +1,44 @@
+{
+    "path": "00028324_tribratanews_resmetro_lampung_polri",
+    "selector": {
+        "date": {
+            "tag": ".tb-article-meta.text-muted.d-flex.align-items-center.flex-wrap.gap-3.mt-3.fs-7.border-top.border-bottom.py-2",
+            "attr": "",
+            "format": "dd/mm/yyyy"
+        },
+        "tags": [
+            ""
+        ],
+        "title": "h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ""
+            ]
+        },
+        "images": [
+            {
+                "tag": ".tb-card.p-3.p-md-4 > img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".tb-article-content"
+        ],
+        "categories": [
+            ""
+        ],
+        "exceptions": [
+            "style",
+            "script"
+        ],
+        "article_link": {
+            "patterns": [],
+            "selectors": []
+        }
+    }
+}

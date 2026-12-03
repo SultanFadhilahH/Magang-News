@@ -1,0 +1,48 @@
+{
+    "path": "00028370_radarmadura_jawapos",
+    "selector": {
+        "date": {
+            "tag": "time",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            ".ui-r-display.ui-r-gap.ui-r-wrap"
+        ],
+        "title": "h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".flex.min-w-0.flex-col > a"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".artikel-lead > figure > img",
+                "attr": "data-src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".ui-r-my.w-full.min-w-0 p"
+        ],
+        "categories": [
+            ""
+        ],
+        "exceptions": [],
+        "article_link": {
+            "patterns": [
+                "Baca Juga: "
+            ],
+            "selectors": [
+                ".readmore"
+            ]
+        }
+    },
+    "full_page": {
+        "page": "all"
+    }
+}

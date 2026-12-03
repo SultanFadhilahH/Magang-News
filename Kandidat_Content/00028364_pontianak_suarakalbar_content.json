@@ -1,0 +1,45 @@
+{
+    "path": "00028364_pontianak_suarakalbar",
+    "selector": {
+        "date": {
+            "tag": ".post-header.meta",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            ".Taglist"
+        ],
+        "title": "h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".fn.author"
+            ]
+        },
+        "images": [
+            {
+                "tag": "",
+                "attr": ""
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".post-body.entry-content p"
+        ],
+        "categories": [
+            ""
+        ],
+        "exceptions": [
+            ".related-postbwrap",
+            "style",
+            "script"
+        ],
+        "article_link": {
+            "patterns": [],
+            "selectors": []
+        }
+    }
+}

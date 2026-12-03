@@ -1,0 +1,45 @@
+{
+    "path": "00028366_okebajo",
+    "selector": {
+        "date": {
+            "tag": ".single-post-date",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            ".tags-pills-list"
+        ],
+        "title": "h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".single-author-name"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".has-watermark-wrapper > a > img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".single-article-content p"
+        ],
+        "categories": [
+            ".cat-label.cat-olahraga"
+        ],
+        "exceptions": [
+            ".single-related-section",
+            "style",
+            "script"
+        ],
+        "article_link": {
+            "patterns": [],
+            "selectors": []
+        }
+    }
+}

@@ -1,0 +1,49 @@
+{
+    "path": "00028299_radiostar_harianjogja",
+    "selector": {
+        "date": {
+            "tag": "[property=\"article:published_time\"]",
+            "attr": "content",
+            "format": "yyyy-mm-dd"
+        },
+        "tags": [
+            ".entry-tags.col-sm-6"
+        ],
+        "title": "h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".entry-author__name"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".entry-thumb.single-entry-thumb > img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".single-body.entry-content.typography-copy p "
+        ],
+        "categories": [
+            ".cat-9.post__cat.cat-theme"
+        ],
+        "exceptions": [
+            "related-posts.single-entry-section",
+            "style",
+            "script"
+        ],
+        "article_link": {
+            "patterns": [
+                "Baca juga : "
+            ],
+            "selectors": [
+                "style"
+            ]
+        }
+    }
+}

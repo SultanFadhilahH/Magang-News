@@ -1,0 +1,48 @@
+{
+    "path": "00028319_sumba_inews",
+    "selector": {
+        "date": {
+            "tag": ".createdAt",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            ".tags"
+        ],
+        "title": "h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".authorList"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".headerImg > img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".bodyArticleWrapper p"
+        ],
+        "categories": [
+            ""
+        ],
+        "exceptions": [
+            ".widgetListArticle.col",
+            "style",
+            "script"
+        ],
+        "article_link": {
+            "patterns": [],
+            "selectors": []
+        }
+    },
+    "full_page": {
+        "page": "all"
+    }
+}

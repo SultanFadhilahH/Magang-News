@@ -1,0 +1,44 @@
+{
+    "path": "00028284_sumbar_sigapnews",
+    "selector": {
+        "date": {
+            "tag": ".date",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            ""
+        ],
+        "title": "h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".detail_author"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".block_single_news > img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".contentberita p"
+        ],
+        "categories": [
+            ""
+        ],
+        "exceptions": [
+            "style",
+            "script"
+        ],
+        "article_link": {
+            "patterns": [],
+            "selectors": []
+        }
+    }
+}

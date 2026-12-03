@@ -1,0 +1,49 @@
+{
+    "path": "00028306_balihbalihan",
+    "selector": {
+        "date": {
+            "tag": ".post-meta-date",
+            "attr": "",
+            "format": "dd/mm/yyyy"
+        },
+        "tags": [
+            ".tag-lists"
+        ],
+        "title": "h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".post-author"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".post-media.post-image > img",
+                "attr": "src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".entry-content.clearfix p"
+        ],
+        "categories": [
+            ".post-cat"
+        ],
+        "exceptions": [
+            ".ts-related-post",
+            "style",
+            "script"
+        ],
+        "article_link": {
+            "patterns": [
+                "Baca juga:"
+            ],
+            "selectors": [
+                ".rekomendasi-artikel"
+            ]
+        }
+    }
+}

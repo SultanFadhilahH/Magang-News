@@ -1,0 +1,49 @@
+{
+    "path": "00028271_radarbatu_jawapos",
+    "selector": {
+        "date": {
+            "tag": "time",
+            "attr": "",
+            "format": "dd MMMM yyyy"
+        },
+        "tags": [
+            ".ui-r-mt"
+        ],
+        "title": "h1",
+        "author": {
+            "pattern": {
+                "open": "",
+                "close": ""
+            },
+            "selectors": [
+                ".flex.flex-row.flex-wrap.items-center.gap-x-1.text-sm"
+            ]
+        },
+        "images": [
+            {
+                "tag": ".artikel-lead > figure > img",
+                "attr": "data-src"
+            }
+        ],
+        "videos": [],
+        "contents": [
+            ".ui-text p"
+        ],
+        "categories": [
+            ""
+        ],
+        "exceptions": [
+            ".ui-r-mb",
+            "style",
+            "script"
+        ],
+        "article_link": {
+            "patterns": [
+                "Baca Juga: "
+            ],
+            "selectors": [
+                ".readmore"
+            ]
+        }
+    }
+}
