@@ -1,0 +1,27 @@
+{
+    "url": "https://mediacenter.slemankab.go.id/",
+    "path": "00028380_mediacenter_slemankab",
+    "selector": {
+        "url": {
+            "tag": "h2.post-title a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": "figure.post-thumb-wrap img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": "time.entry-date"
+            },
+            "category": {
+                "tag": "ul.post-categories li.cat-item a"
+            }
+        },
+        "title": {
+            "tag": "h2.post-title a"
+        },
+        "container": ".news-list-wrap article.post"
+    },
+    "tunnel_mode": "venom"
+}

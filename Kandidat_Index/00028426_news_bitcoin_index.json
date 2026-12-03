@@ -1,0 +1,26 @@
+{
+    "url": "https://news.bitcoin.com/",
+    "path": "00028426_news_bitcoin",
+    "selector": {
+        "url": {
+            "tag": "a[href]",
+            "prefix": "https://news.bitcoin.com"
+        },
+        "meta": {
+            "img": {
+                "tag": "img[data-nimg='1']",
+                "prefix": "https://news.bitcoin.com"
+            },
+            "time": {
+                "tag": ".group.relative.flex > div.flex > span:nth-child(2)"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": ".group.relative.flex > div.flex > span:first-child"
+        },
+        "container": ".news-wide\\:flex .group.relative.flex"
+    }
+}

@@ -1,0 +1,26 @@
+{
+    "url": "https://lenteramaluku.com/",
+    "path": "00028389_lenteramaluku",
+    "selector": {
+        "url": {
+            "tag": "h2.entry-title a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": "a.post-thumbnail img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": "time.entry-date.published"
+            },
+            "category": {
+                "tag": ".cat-links-content a"
+            }
+        },
+        "title": {
+            "tag": "h2.entry-title a"
+        },
+        "container": "#primary article.post"
+    }
+}

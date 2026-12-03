@@ -1,0 +1,26 @@
+{
+    "url": "https://sumsel.akurat.co/",
+    "path": "00028361_sumsel_akurat",
+    "selector": {
+        "url": {
+            "tag": "h3 a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": "img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": "time"
+            },
+            "category": {
+                "tag": "div.flex.gap-3 > a"
+            }
+        },
+        "title": {
+            "tag": "h3 a"
+        },
+        "container": "div.flex.gap-3.lg\\:gap-4"
+    }
+}

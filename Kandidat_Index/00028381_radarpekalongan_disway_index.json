@@ -1,0 +1,26 @@
+{
+    "url": "https://radarpekalongan.disway.id/",
+    "path": "00028381_radarpekalongan_disway",
+    "selector": {
+        "url": {
+            "tag": "h2.media-heading a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": "img.gambarkecil",
+                "prefix": ""
+            },
+            "time": {
+                "tag": "p.date"
+            },
+            "category": {
+                "tag": "p.labelkanal a span"
+            }
+        },
+        "title": {
+            "tag": "h2.media-heading a"
+        },
+        "container": "section > div.bottom-15"
+    }
+}

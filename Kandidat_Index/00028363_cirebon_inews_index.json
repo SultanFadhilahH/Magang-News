@@ -1,0 +1,26 @@
+{
+    "url": "https://cirebon.inews.id/",
+    "path": "00028363_cirebon_inews",
+    "selector": {
+        "url": {
+            "tag": "h4.cardTitle a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": "figure.cardImg img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": "div.postTime"
+            },
+            "category": {
+                "tag": "div.kanal"
+            }
+        },
+        "title": {
+            "tag": "h4.cardTitle a"
+        },
+        "container": "article.cardArticle"
+    }
+}

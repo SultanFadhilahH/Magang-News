@@ -1,0 +1,27 @@
+{
+    "url": "https://news.lavx.hu/",
+    "path": "00028371_news_lavx",
+    "selector": {
+        "url": {
+            "tag": "",
+            "prefix": "https://news.lavx.hu"
+        },
+        "meta": {
+            "img": {
+                "tag": "div.article-card__image img",
+                "attr": "src",
+                "prefix": ""
+            },
+            "time": {
+                "tag": "div.article-card__date"
+            },
+            "category": {
+                "tag": "div.article-card__category"
+            }
+        },
+        "title": {
+            "tag": "h3.article-card__title"
+        },
+        "container": "div.articles-grid a.article-card"
+    }
+}

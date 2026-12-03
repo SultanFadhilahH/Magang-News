@@ -1,0 +1,26 @@
+{
+    "url": "https://jatim.suara.com/",
+    "path": "00028365_jatim_suara",
+    "selector": {
+        "url": {
+            "tag": "div.text-list-item-y a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": "div.img-thumb-4 img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": "div.date-list-item-y"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": "div.text-list-item-y a"
+        },
+        "container": "div.list-item-y-img-retangle div.item"
+    }
+}

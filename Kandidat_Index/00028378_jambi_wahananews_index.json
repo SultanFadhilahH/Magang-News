@@ -1,0 +1,26 @@
+{
+    "url": "https://jambi.wahananews.co/",
+    "path": "00028378_jambi_wahananews",
+    "selector": {
+        "url": {
+            "tag": "a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": "img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": "span.kronologi-done"
+            },
+            "category": {
+                "tag": "h3, h5"
+            }
+        },
+        "title": {
+            "tag": "h2"
+        },
+        "container": "article.allnews-item, article.allnews-kat-item"
+    }
+}

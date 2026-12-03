@@ -1,0 +1,26 @@
+{
+    "url": "https://tribratanewspoldakaltim.com/",
+    "path": "00028423_tribratanewspoldakaltim",
+    "selector": {
+        "url": {
+            "tag": ".post-meta .post-title a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".media > a.image-link > span.wp-post-image",
+                "prefix": "data-bgsrc"
+            },
+            "time": {
+                "tag": ".post-meta-items time.post-date"
+            },
+            "category": {
+                "tag": ".cat-labels a.category"
+            }
+        },
+        "title": {
+            "tag": ".post-meta .post-title a"
+        },
+        "container": ".block-content .loop article.l-post.small-post"
+    }
+}

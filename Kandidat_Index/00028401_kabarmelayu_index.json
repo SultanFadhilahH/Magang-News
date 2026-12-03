@@ -1,0 +1,26 @@
+{
+    "url": "https://www.kabarmelayu.com/",
+    "path": "00028401_kabarmelayu",
+    "selector": {
+        "url": {
+            "tag": "header.card-header h2.card-title a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": "figure.card-image",
+                "prefix": ""
+            },
+            "time": {
+                "tag": "header.card-header time.card-time"
+            },
+            "category": {
+                "tag": "header.card-header span.card-label a"
+            }
+        },
+        "title": {
+            "tag": "header.card-header h2.card-title a"
+        },
+        "container": ".leftbig > .card > article.card--visual"
+    }
+}

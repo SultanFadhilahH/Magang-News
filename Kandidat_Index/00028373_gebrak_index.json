@@ -1,0 +1,27 @@
+{
+    "url": "https://www.gebrak.id/",
+    "path": "00028373_gebrak",
+    "selector": {
+        "url": {
+            "tag": "h3.article-title a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": "figure.categorised-article img",
+                "attr": "src",
+                "prefix": ""
+            },
+            "time": {
+                "tag": "span.posts-date a"
+            },
+            "category": {
+                "tag": "a.covernews-categories"
+            }
+        },
+        "title": {
+            "tag": "h3.article-title a"
+        },
+        "container": "article.latest-posts-grid"
+    }
+}

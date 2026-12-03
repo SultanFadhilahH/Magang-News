@@ -1,0 +1,26 @@
+{
+    "url": "https://kaltengsatu.com/",
+    "path": "00028387_kaltengsatu",
+    "selector": {
+        "url": {
+            "tag": "h5 a",
+            "prefix": "https://kaltengsatu.com"
+        },
+        "meta": {
+            "img": {
+                "tag": "img",
+                "prefix": "https://kaltengsatu.com"
+            },
+            "time": {
+                "tag": "span.cl8 > span.f1-s-3:last-child"
+            },
+            "category": {
+                "tag": "span.cl8 > a"
+            }
+        },
+        "title": {
+            "tag": "h5 a"
+        },
+        "container": "#LINTAS-KALTENG-1 .m-b-30"
+    }
+}

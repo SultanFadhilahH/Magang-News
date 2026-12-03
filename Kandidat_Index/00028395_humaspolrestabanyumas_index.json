@@ -1,0 +1,26 @@
+{
+    "url": "https://www.humaspolrestabanyumas.com/",
+    "path": "00028395_humaspolrestabanyumas",
+    "selector": {
+        "url": {
+            "tag": "a.text-secondary.font-weight-bold",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": "img.img-fluid",
+                "prefix": ""
+            },
+            "time": {
+                "tag": "a.text-body small"
+            },
+            "author": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": "a.text-secondary.font-weight-bold"
+        },
+        "container": ".col-lg-8 > .row > div > div.mb-3"
+    }
+}

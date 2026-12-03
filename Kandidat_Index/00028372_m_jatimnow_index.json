@@ -1,0 +1,27 @@
+{
+    "url": "https://m.jatimnow.com/",
+    "path": "00028372_m_jatimnow",
+    "selector": {
+        "url": {
+            "tag": "h2.entry-title a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": "a.post-thumbnail img",
+                "attr": "src",
+                "prefix": ""
+            },
+            "time": {
+                "tag": "span.posted-on"
+            },
+            "category": {
+                "tag": "span.category"
+            }
+        },
+        "title": {
+            "tag": "h2.entry-title a"
+        },
+        "container": "article.post"
+    }
+}

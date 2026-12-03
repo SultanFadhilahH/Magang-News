@@ -1,0 +1,26 @@
+{
+    "url": "https://www.nusantaraindonesia.id/",
+    "path": "00028383_nusantaraindonesia",
+    "selector": {
+        "url": {
+            "tag": "h2.post_title a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".post_thumbnail img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".post_date time.published"
+            },
+            "category": {
+                "tag": ".post_labels a"
+            }
+        },
+        "title": {
+            "tag": "h2.post_title a"
+        },
+        "container": ".blog_posts article.post_outer"
+    }
+}

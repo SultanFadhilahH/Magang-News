@@ -1,0 +1,26 @@
+{
+    "url": "https://www.mediasuaramabes.co.id/",
+    "path": "00028388_mediasuaramabes",
+    "selector": {
+        "url": {
+            "tag": "h3 a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": "img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": "li._date"
+            },
+            "category": {
+                "tag": "._category a"
+            }
+        },
+        "title": {
+            "tag": "h3 a"
+        },
+        "container": "#latest-blog .grid .loop"
+    }
+}

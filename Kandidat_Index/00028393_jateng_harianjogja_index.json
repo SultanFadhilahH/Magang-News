@@ -1,0 +1,26 @@
+{
+    "url": "https://jateng.harianjogja.com/",
+    "path": "00028393_jateng_harianjogja",
+    "selector": {
+        "url": {
+            "tag": "a.latest-news-link",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".latest-news-image img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".latest-news-date"
+            },
+            "author": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": "h3.latest-news-title"
+        },
+        "container": ".latest-news-list > article.latest-news-item"
+    }
+}

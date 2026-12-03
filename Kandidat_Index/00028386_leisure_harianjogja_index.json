@@ -1,0 +1,26 @@
+{
+    "url": "https://leisure.harianjogja.com/",
+    "path": "00028386_leisure_harianjogja",
+    "selector": {
+        "url": {
+            "tag": "a.latest-news-link",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".latest-news-image img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".latest-news-date"
+            },
+            "category": {
+                "tag": ".latest-news-category"
+            }
+        },
+        "title": {
+            "tag": "h3.latest-news-title"
+        },
+        "container": "article.latest-news-item"
+    }
+}

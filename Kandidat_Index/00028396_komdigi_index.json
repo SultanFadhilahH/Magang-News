@@ -1,0 +1,27 @@
+{
+    "url": "https://www.komdigi.go.id/",
+    "path": "00028396_komdigi",
+    "selector": {
+        "url": {
+            "tag": "a.font-bold",
+            "prefix": "https://www.komdigi.go.id"
+        },
+        "meta": {
+            "img": {
+                "tag": "img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": "span.text-netral-black-05:last-child"
+            },
+            "author": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": "a.font-bold"
+        },
+        "container": "section.mt-5 .grid.grid-cols-3 > div"
+    },
+    "tunnedl_mode": "venom"
+}

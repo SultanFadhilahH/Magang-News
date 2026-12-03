@@ -1,0 +1,26 @@
+{
+    "url": "https://news.unismuh.ac.id/",
+    "path": "00028421_news_unismuh",
+    "selector": {
+        "url": {
+            "tag": ".entry-title a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".rt-image img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".post-date"
+            },
+            "category": {
+                "tag": ".post-terms a"
+            }
+        },
+        "title": {
+            "tag": ".entry-title a"
+        },
+        "container": ".rt-item.rt-item-list"
+    }
+}

@@ -1,0 +1,28 @@
+{
+    "url": "https://statusjabar.com/",
+    "path": "00028367_statusjabar",
+    "selector": {
+        "url": {
+            "tag": "h3.entry-title a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": "span.entry-thumb",
+                "attr": "data-img-url",
+                "prefix": ""
+            },
+            "time": {
+                "tag": "time.entry-date"
+            },
+            "category": {
+                "tag": "a.td-post-category"
+            }
+        },
+        "title": {
+            "tag": "h3.entry-title a"
+        },
+        "container": "div.td_module_wrap"
+    },
+    "tunnel_mode": "venom"
+}

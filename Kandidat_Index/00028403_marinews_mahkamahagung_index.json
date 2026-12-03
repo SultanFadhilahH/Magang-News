@@ -1,0 +1,27 @@
+{
+    "url": "https://marinews.mahkamahagung.go.id/",
+    "path": "00028403_marinews_mahkamahagung",
+    "selector": {
+        "url": {
+            "tag": ".feature-box-content > a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".feature-box-icon img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".feature-box-content > span"
+            },
+            "category": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": "h2.judulma"
+        },
+        "container": ".latestku > .col-xl-12"
+    },
+    "tunnel_mode": "venom"
+}

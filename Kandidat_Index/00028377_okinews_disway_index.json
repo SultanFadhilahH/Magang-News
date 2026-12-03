@@ -1,0 +1,26 @@
+{
+    "url": "https://okinews.disway.id/",
+    "path": "00028377_okinews_disway",
+    "selector": {
+        "url": {
+            "tag": "h2.media-heading a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": "img.gambarkecil",
+                "prefix": ""
+            },
+            "time": {
+                "tag": "p.date"
+            },
+            "category": {
+                "tag": "p.labelkanal a"
+            }
+        },
+        "title": {
+            "tag": "h2.media-heading a"
+        },
+        "container": "div.bottom-15"
+    }
+}

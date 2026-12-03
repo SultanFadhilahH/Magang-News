@@ -1,0 +1,26 @@
+{
+    "url": "https://cuitankaltim.com/",
+    "path": "00028385_cuitankaltim",
+    "selector": {
+        "url": {
+            "tag": "h3.jeg_post_title a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".jeg_thumb img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".jeg_meta_date a"
+            },
+            "category": {
+                "tag": ".jeg_post_category a"
+            }
+        },
+        "title": {
+            "tag": "h3.jeg_post_title a"
+        },
+        "container": ".jeg_postblock_5 .jeg_posts article.jeg_post"
+    }
+}

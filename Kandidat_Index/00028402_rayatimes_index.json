@@ -1,0 +1,26 @@
+{
+    "url": "https://rayatimes.id/",
+    "path": "00028402_rayatimes",
+    "selector": {
+        "url": {
+            "tag": "h3.wc-head a.wc-link",
+            "prefix": "https://rayatimes.id"
+        },
+        "meta": {
+            "img": {
+                "tag": ".wc-photo img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".wc-meta time"
+            },
+            "category": {
+                "tag": "a.wc-kanal"
+            }
+        },
+        "title": {
+            "tag": "h3.wc-head a.wc-link"
+        },
+        "container": "#wc-latest > article[data-card]"
+    }
+}

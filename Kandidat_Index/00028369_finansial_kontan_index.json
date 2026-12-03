@@ -1,0 +1,27 @@
+{
+    "url": "https://finansial.kontan.co.id/",
+    "path": "00028369_finansial_kontan",
+    "selector": {
+        "url": {
+            "tag": "div.sp-hl h1 a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": "div.pic img",
+                "attr": "src",
+                "prefix": ""
+            },
+            "time": {
+                "tag": "div.ket span.font-gray"
+            },
+            "category": {
+                "tag": "div.ket span.linkto-orange a"
+            }
+        },
+        "title": {
+            "tag": "div.sp-hl h1 a"
+        },
+        "container": "ul#list-news > li"
+    }
+}

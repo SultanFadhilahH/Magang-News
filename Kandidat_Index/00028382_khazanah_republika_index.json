@@ -1,0 +1,26 @@
+{
+    "url": "https://khazanah.republika.co.id/",
+    "path": "00028382_khazanah_republika",
+    "selector": {
+        "url": {
+            "tag": "a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": "div.thumbnail img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": "div.caption div.date"
+            },
+            "category": {
+                "tag": "div.caption div.date span.kanal-info"
+            }
+        },
+        "title": {
+            "tag": "div.caption h3 span"
+        },
+        "container": "ul.wrap-latest > li.conten1"
+    }
+}

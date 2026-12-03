@@ -1,0 +1,26 @@
+{
+    "url": "https://banten.idntimes.com/",
+    "path": "00028405_banten_idntimes",
+    "selector": {
+        "url": {
+            "tag": "div[data-cy=\"ds-card-article-image\"] a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": "div[data-cy=\"ds-card-article-image\"] img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": "span[data-cy=\"ds-card-article-pubdate\"]"
+            },
+            "category": {
+                "tag": "span[data-cy=\"ds-card-article-category\"]"
+            }
+        },
+        "title": {
+            "tag": "h3[data-cy=\"ds-card-article-title\"]"
+        },
+        "container": "section[data-cy=\"dynamic-section-grid\"] ul > li"
+    }
+}

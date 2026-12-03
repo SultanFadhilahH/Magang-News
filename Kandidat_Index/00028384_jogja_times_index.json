@@ -1,0 +1,26 @@
+{
+    "url": "https://jogja.times.co.id/",
+    "path": "00028384_jogja_times",
+    "selector": {
+        "url": {
+            "tag": "",
+            "prefix": "https://jogja.times.co.id"
+        },
+        "meta": {
+            "img": {
+                "tag": "img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": "span:last-child"
+            },
+            "category": {
+                "tag": "span.badge"
+            }
+        },
+        "title": {
+            "tag": "h3"
+        },
+        "container": "section.mb-10 a"
+    }
+}

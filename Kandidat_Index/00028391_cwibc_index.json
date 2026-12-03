@@ -1,0 +1,26 @@
+{
+    "url": "https://cwibc.co.id/",
+    "path": "00028391_cwibc",
+    "selector": {
+        "url": {
+            "tag": "h2.oduu-article-title a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".oduu-article-image img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".oduu-article-date"
+            },
+            "category": {
+                "tag": ".oduu-article-category"
+            }
+        },
+        "title": {
+            "tag": "h2.oduu-article-title a"
+        },
+        "container": "#last_posts_content > .oduu-article-item.oduu-article-item-index"
+    }
+}

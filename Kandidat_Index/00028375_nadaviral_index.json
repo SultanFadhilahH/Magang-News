@@ -1,0 +1,26 @@
+{
+    "url": "https://nadaviral.com/",
+    "path": "00028375_nadaviral",
+    "selector": {
+        "url": {
+            "tag": "a.news-feed-link",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": "img.newsfeed-image",
+                "prefix": ""
+            },
+            "time": {
+                "tag": "p.tanggal"
+            },
+            "category": {
+                "tag": "p.kategori"
+            }
+        },
+        "title": {
+            "tag": "h2.news-feed-judul"
+        },
+        "container": "div.news-feed-list"
+    }
+}

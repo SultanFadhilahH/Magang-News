@@ -1,0 +1,26 @@
+{
+    "url": "https://analisasiber.com/",
+    "path": "00028394_analisasiber",
+    "selector": {
+        "url": {
+            "tag": "h2.entry-title a",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".content-thumbnail img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".posted-on time.entry-date"
+            },
+            "author": {
+                "tag": ".entry-author a span"
+            }
+        },
+        "title": {
+            "tag": "h2.entry-title a"
+        },
+        "container": "#gmr-main-load > article"
+    }
+}

@@ -1,0 +1,26 @@
+{
+    "url": "https://hukum.rakyat.news/",
+    "path": "00028400_hukum_rakyat",
+    "selector": {
+        "url": {
+            "tag": "h2 a.media-title",
+            "prefix": ""
+        },
+        "meta": {
+            "img": {
+                "tag": ".indeks-image img",
+                "prefix": ""
+            },
+            "time": {
+                "tag": ".indeks-date time.timeago"
+            },
+            "author": {
+                "tag": ""
+            }
+        },
+        "title": {
+            "tag": "h2 a.media-title"
+        },
+        "container": ".widget.indeks .widget-box > .indeks-item.media"
+    }
+}
